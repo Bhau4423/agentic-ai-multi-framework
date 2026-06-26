@@ -4,6 +4,10 @@ from agents.generator_agent.requirement_mapper import (
     RequirementMapper
 )
 
+from agents.generator_agent.framework_selector import (
+    FrameworkSelector
+)
+
 from agents.generator_agent.page_mapper import (
     PageMapper
 )
@@ -51,6 +55,12 @@ class GeneratorAgent:
             "\n========== AGENT 3 STARTED =========="
         )
 
+        framework = FrameworkSelector.get_framework()
+
+        print(
+            f"\nSelected Framework: {framework}"
+        )
+
         # --------------------------------
         # FRAMEWORK STRUCTURE
         # --------------------------------
@@ -59,9 +69,17 @@ class GeneratorAgent:
             "\nCreating Framework Structure..."
         )
 
-        folders = (
-            FrameworkStructureGenerator.create()
-        )
+        if framework == "java-selenium":
+
+            folders = (
+                FrameworkStructureGenerator.create()
+            )
+
+        else:
+
+            raise NotImplementedError(
+                "Python Playwright generator is under development."
+            )
 
         # print(
         #     f"Folders Created: "
@@ -93,9 +111,17 @@ class GeneratorAgent:
             "\nGenerating Config..."
         )
 
-        config_file = (
-            ConfigGenerator.save()
-        )
+        if framework == "java-selenium":
+
+            config_file = (
+                ConfigGenerator.save()
+            )
+
+        else:
+
+            raise NotImplementedError(
+                "Python Playwright generator is under development."
+            )
 
         # print(
         #     f"Generated Config: "
@@ -110,10 +136,18 @@ class GeneratorAgent:
             "\nGenerating Base Framework..."
         )
 
-        base_file = (
-            BaseTestGenerator.save()
-        )
+        if framework == "java-selenium":
 
+            base_file = (
+                BaseTestGenerator.save()
+            )
+
+        else:
+
+            raise NotImplementedError(
+                "Python Playwright generator is under development."
+            )
+        
         # print(
         #     f"Generated Base Test: "
         #     f"{base_file}"
@@ -137,11 +171,19 @@ class GeneratorAgent:
 
         for page_object in page_objects:
 
-            file_path = (
-                JavaPageGenerator.save(
-                    page_object
+            if framework == "java-selenium":
+
+                file_path = (
+                    JavaPageGenerator.save(
+                        page_object
+                    )
                 )
-            )
+
+            else:
+
+                raise NotImplementedError(
+                    "Python Playwright generator is under development."
+                )
 
             generated_pages.append(
                 file_path
