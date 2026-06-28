@@ -165,6 +165,10 @@
                     "href": "download/sample-upload.txt"
                 },
                 {
+                    "text": "pdf-1mb.pdf",
+                    "href": "download/pdf-1mb.pdf"
+                },
+                {
                     "text": "test_upload_file.txt",
                     "href": "download/test_upload_file.txt"
                 },
@@ -185,6 +189,10 @@
                     "href": "download/688165639_2458324464594288_4131857674296524052_n.jpg"
                 },
                 {
+                    "text": "sampleFile.txt",
+                    "href": "download/sampleFile.txt"
+                },
+                {
                     "text": "sample-zip-file.zip",
                     "href": "download/sample-zip-file.zip"
                 },
@@ -193,12 +201,32 @@
                     "href": "download/Consignment.jpeg"
                 },
                 {
+                    "text": "nfile.jpg",
+                    "href": "download/nfile.jpg"
+                },
+                {
+                    "text": "69a8927e97b2d.jpg",
+                    "href": "download/69a8927e97b2d.jpg"
+                },
+                {
+                    "text": "contacts.csv",
+                    "href": "download/contacts.csv"
+                },
+                {
                     "text": "New Location PU code details.txt",
                     "href": "download/New Location PU code details.txt"
                 },
                 {
+                    "text": "image (8).png",
+                    "href": "download/image (8).png"
+                },
+                {
                     "text": "QeagleLogo.jpeg",
                     "href": "download/QeagleLogo.jpeg"
+                },
+                {
+                    "text": "MA.pdf",
+                    "href": "download/MA.pdf"
                 },
                 {
                     "text": "rf_upload_4o7yudpf.txt",
@@ -207,6 +235,10 @@
                 {
                     "text": "rf_upload_p0eqv892.txt",
                     "href": "download/rf_upload_p0eqv892.txt"
+                },
+                {
+                    "text": "upload_file.txt",
+                    "href": "download/upload_file.txt"
                 },
                 {
                     "text": "testing_firefox.pdf",
@@ -225,12 +257,20 @@
                     "href": "download/testing_edge.pdf"
                 },
                 {
+                    "text": "loopqa-upload-test.txt",
+                    "href": "download/loopqa-upload-test.txt"
+                },
+                {
                     "text": "test_upload.txt",
                     "href": "download/test_upload.txt"
                 },
                 {
                     "text": "testing.pdf",
                     "href": "download/testing.pdf"
+                },
+                {
+                    "text": "testing.mp3",
+                    "href": "download/testing.mp3"
                 },
                 {
                     "text": "20MB.bin",
@@ -247,6 +287,10 @@
                 {
                     "text": "some-file.txt",
                     "href": "download/some-file.txt"
+                },
+                {
+                    "text": "test.txt",
+                    "href": "download/test.txt"
                 },
                 {
                     "text": "Elemental Selenium",
@@ -300,27 +344,6 @@
                 {
                     "text": "",
                     "href": "https://github.com/tourdedave/the-internet"
-                },
-                {
-                    "text": "Elemental Selenium",
-                    "href": "http://elementalselenium.com/"
-                }
-            ],
-            "forms": [],
-            "tables": []
-        },
-        {
-            "page_name": "dynamic_content",
-            "url": "https://the-internet.herokuapp.com/dynamic_content",
-            "elements": [],
-            "links": [
-                {
-                    "text": "",
-                    "href": "https://github.com/tourdedave/the-internet"
-                },
-                {
-                    "text": "click here",
-                    "href": "/dynamic_content?with_content=static"
                 },
                 {
                     "text": "Elemental Selenium",
@@ -911,6 +934,27 @@
                     ]
                 }
             ],
+            "tables": []
+        },
+        {
+            "page_name": "windows",
+            "url": "https://the-internet.herokuapp.com/windows",
+            "elements": [],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Click Here",
+                    "href": "/windows/new"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
             "tables": []
         }
     ]

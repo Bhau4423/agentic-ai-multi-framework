@@ -50,28 +50,28 @@
             "url": "/hovers"
         },
         {
-            "page_name": "Dynamic Content",
-            "url": "/dynamic_content"
-        },
-        {
             "page_name": "Inputs",
             "url": "/inputs"
-        },
-        {
-            "page_name": "Horizontal Slider",
-            "url": "/horizontal_slider"
         },
         {
             "page_name": "Infinite Scroll",
             "url": "/infinite_scroll"
         },
         {
-            "page_name": "Typos",
-            "url": "/typos"
-        },
-        {
             "page_name": "Geolocation",
             "url": "/geolocation"
+        },
+        {
+            "page_name": "Windows",
+            "url": "/windows"
+        },
+        {
+            "page_name": "Horizontal Slider",
+            "url": "/horizontal_slider"
+        },
+        {
+            "page_name": "Typos",
+            "url": "/typos"
         }
     ],
     "requirements": [
@@ -158,7 +158,7 @@
         {
             "id": "FR-017",
             "title": "Load New Notification Message",
-            "description": "The system shall allow the user to refresh or load a new notification message."
+            "description": "The system shall allow the user to trigger the loading of a new notification message."
         },
         {
             "id": "FR-018",
@@ -168,42 +168,42 @@
         {
             "id": "FR-019",
             "title": "Close Ad and Prevent Reappearance",
-            "description": "The system shall allow the user to close the advertisement and suppress its display on subsequent visits."
+            "description": "The system shall allow the user to close the advertisement and suppress its display on subsequent page loads."
         },
         {
             "id": "FR-020",
             "title": "Ad Re-enablement",
-            "description": "The system shall allow the user to re-enable an ad that has been previously closed."
+            "description": "The system shall allow users to re-enable a previously closed advertisement."
         },
         {
             "id": "FR-021",
-            "title": "Random Typo Behavior",
+            "title": "Random Typo Generation",
             "description": "The system shall randomly include or exclude typos in the displayed text upon page load."
         },
         {
             "id": "FR-022",
-            "title": "Add Element Action",
-            "description": "The system shall add a new element to the page when the add element trigger is activated."
+            "title": "Dynamic Element Management",
+            "description": "The system shall allow users to add and remove elements dynamically from the page."
         },
         {
             "id": "FR-023",
-            "title": "Remove Added Elements",
-            "description": "The system shall allow the removal of dynamically added elements from the page."
+            "title": "Element Visibility Toggle",
+            "description": "The system shall exhibit variable element visibility across different page loads."
         },
         {
             "id": "FR-024",
-            "title": "Hover-to-Reveal Behavior",
-            "description": "The system shall reveal hidden user details when the user hovers over an image."
+            "title": "Hover Detail Reveal",
+            "description": "The system shall reveal hidden user details when the user hovers over specific images."
         },
         {
             "id": "FR-025",
             "title": "Dynamic Content Refresh",
-            "description": "The system shall load new text and images on each page refresh."
+            "description": "The system shall load new content on page refresh and support static content modes."
         },
         {
             "id": "FR-026",
             "title": "Numeric Input Handling",
-            "description": "The system shall accept numeric entry in the designated input field."
+            "description": "The system shall accept and process numeric input values."
         },
         {
             "id": "FR-027",
@@ -213,22 +213,22 @@
         {
             "id": "FR-028",
             "title": "Custom Context Menu",
-            "description": "The system shall provide a custom context menu triggered by a right-click action."
+            "description": "The system shall trigger a custom context menu and execute a JavaScript alert upon selection."
         },
         {
             "id": "FR-029",
             "title": "Exit Intent Detection",
-            "description": "The system shall detect when the mouse leaves the viewport and trigger a modal window."
+            "description": "The system shall detect when the mouse leaves the viewport and display a modal window."
         },
         {
             "id": "FR-030",
             "title": "Password Retrieval",
-            "description": "The system shall allow users to submit an email address to initiate a password retrieval process."
+            "description": "The system shall process a request to retrieve a password for a provided email address."
         },
         {
             "id": "FR-031",
             "title": "Geolocation Access",
-            "description": "The system shall retrieve and display the user's current geographic coordinates."
+            "description": "The system shall retrieve and display the user's current latitude and longitude."
         },
         {
             "id": "FR-032",
@@ -238,12 +238,12 @@
         {
             "id": "FR-033",
             "title": "Infinite Scroll Content Loading",
-            "description": "The system shall dynamically load content as the user scrolls and stop loading when no further content is available."
+            "description": "The system shall dynamically load content as the user scrolls down the page."
         },
         {
             "id": "FR-034",
             "title": "Window Management",
-            "description": "The system shall handle the opening of new windows, ensuring the base page remains functional if pop-ups are blocked."
+            "description": "The system shall support the opening of new windows."
         }
     ],
     "acceptance_criteria": [
@@ -263,13 +263,13 @@
             "id": "AC-003",
             "requirement_id": "FR-002",
             "requirement_title": "File Upload",
-            "description": "User shall be able to select a file from the local system."
+            "description": "User shall be able to select a file from the local system for upload."
         },
         {
             "id": "AC-004",
             "requirement_id": "FR-002",
             "requirement_title": "File Upload",
-            "description": "User shall receive confirmation upon successful file upload."
+            "description": "System shall confirm successful receipt of the uploaded file."
         },
         {
             "id": "AC-005",
@@ -281,7 +281,7 @@
             "id": "AC-006",
             "requirement_id": "FR-003",
             "requirement_title": "File Download",
-            "description": "The system shall provide the requested file to the user's local system."
+            "description": "System shall provide the requested file to the user's local system."
         },
         {
             "id": "AC-007",
@@ -341,7 +341,7 @@
             "id": "AC-016",
             "requirement_id": "FR-008",
             "requirement_title": "User Authentication",
-            "description": "System shall navigate to the secure area upon successful authentication."
+            "description": "System shall navigate to the secure area page upon successful authentication."
         },
         {
             "id": "AC-017",
@@ -353,13 +353,13 @@
             "id": "AC-018",
             "requirement_id": "FR-009",
             "requirement_title": "Error Handling for Invalid Credentials",
-            "description": "System shall prevent navigation to the secure area when credentials are invalid."
+            "description": "System shall prevent navigation to the secure area page upon failed authentication."
         },
         {
             "id": "AC-019",
             "requirement_id": "FR-010",
             "requirement_title": "Dropdown Selection",
-            "description": "System shall display 'Option 1' and 'Option 2' as selectable choices."
+            "description": "System shall display 'Option 1' and 'Option 2' as selectable options."
         },
         {
             "id": "AC-020",
@@ -377,7 +377,7 @@
             "id": "AC-022",
             "requirement_id": "FR-002",
             "requirement_title": "File Upload",
-            "description": "System shall provide a mechanism to initiate the upload process."
+            "description": "System shall process the upload action upon clicking the upload button."
         },
         {
             "id": "AC-023",
@@ -395,13 +395,13 @@
             "id": "AC-025",
             "requirement_id": "FR-012",
             "requirement_title": "Confirm and Prompt Triggers",
-            "description": "A confirm dialog must appear when the confirm trigger is activated."
+            "description": "A JavaScript confirm dialog must appear when the confirm trigger is activated."
         },
         {
             "id": "AC-026",
             "requirement_id": "FR-012",
             "requirement_title": "Confirm and Prompt Triggers",
-            "description": "A prompt dialog must appear when the prompt trigger is activated."
+            "description": "A JavaScript prompt dialog must appear when the prompt trigger is activated."
         },
         {
             "id": "AC-027",
@@ -461,13 +461,13 @@
             "id": "AC-036",
             "requirement_id": "FR-017",
             "requirement_title": "Load New Notification Message",
-            "description": "The system must not produce runtime errors when loading a new message."
+            "description": "The system must remain stable and error-free when loading new messages."
         },
         {
             "id": "AC-037",
             "requirement_id": "FR-018",
             "requirement_title": "Entry Ad Display on First Load",
-            "description": "The advertisement must be displayed automatically upon page load."
+            "description": "An advertisement modal must appear automatically when the page is loaded."
         },
         {
             "id": "AC-038",
@@ -479,7 +479,7 @@
             "id": "AC-039",
             "requirement_id": "FR-019",
             "requirement_title": "Close Ad and Prevent Reappearance",
-            "description": "The advertisement must be removed from view upon clicking the close control."
+            "description": "The advertisement must be removed from view when the close action is performed."
         },
         {
             "id": "AC-040",
@@ -491,61 +491,61 @@
             "id": "AC-041",
             "requirement_id": "FR-020",
             "requirement_title": "Ad Re-enablement",
-            "description": "Ad shall be displayed on page load after re-enabling."
+            "description": "User can trigger the re-enablement action when the ad is closed."
         },
         {
             "id": "AC-042",
             "requirement_id": "FR-020",
             "requirement_title": "Ad Re-enablement",
-            "description": "Ad shall not be shown if it has not been re-enabled after closing."
+            "description": "The ad shall reappear on subsequent page loads after re-enablement."
         },
         {
             "id": "AC-043",
             "requirement_id": "FR-021",
-            "requirement_title": "Random Typo Behavior",
-            "description": "Text shall display correctly without typos on some page loads."
+            "requirement_title": "Random Typo Generation",
+            "description": "The page shall display text that varies in correctness across multiple refreshes."
         },
         {
             "id": "AC-044",
             "requirement_id": "FR-021",
-            "requirement_title": "Random Typo Behavior",
-            "description": "Text shall display with at least one typo on some page loads."
+            "requirement_title": "Random Typo Generation",
+            "description": "The system shall render descriptive text regarding the random typo behavior."
         },
         {
             "id": "AC-045",
             "requirement_id": "FR-022",
-            "requirement_title": "Add Element Action",
-            "description": "A new element shall be added to the DOM upon each activation."
+            "requirement_title": "Dynamic Element Management",
+            "description": "The system shall add a new element to the DOM upon user request."
         },
         {
             "id": "AC-046",
             "requirement_id": "FR-022",
-            "requirement_title": "Add Element Action",
-            "description": "The system shall support multiple consecutive additions."
+            "requirement_title": "Dynamic Element Management",
+            "description": "The system shall remove a specific element from the DOM upon user request."
         },
         {
             "id": "AC-047",
             "requirement_id": "FR-023",
-            "requirement_title": "Remove Added Elements",
-            "description": "The selected element shall be removed from the DOM."
+            "requirement_title": "Element Visibility Toggle",
+            "description": "Page elements shall appear or disappear randomly across different page loads."
         },
         {
             "id": "AC-048",
             "requirement_id": "FR-023",
-            "requirement_title": "Remove Added Elements",
-            "description": "The removed element shall no longer be visible to the user."
+            "requirement_title": "Element Visibility Toggle",
+            "description": "The page shall provide descriptive text explaining the visibility behavior."
         },
         {
             "id": "AC-049",
             "requirement_id": "FR-024",
-            "requirement_title": "Hover-to-Reveal Behavior",
-            "description": "User details shall become visible when the mouse pointer is over the image."
+            "requirement_title": "Hover Detail Reveal",
+            "description": "User details shall be hidden by default on initial page load."
         },
         {
             "id": "AC-050",
             "requirement_id": "FR-024",
-            "requirement_title": "Hover-to-Reveal Behavior",
-            "description": "User details shall be hidden when the mouse pointer leaves the image area."
+            "requirement_title": "Hover Detail Reveal",
+            "description": "User details shall become visible when the mouse pointer is over the image."
         },
         {
             "id": "AC-051",
@@ -557,175 +557,175 @@
             "id": "AC-052",
             "requirement_id": "FR-025",
             "requirement_title": "Dynamic Content Refresh",
-            "description": "Content shall remain static when the static content parameter is applied."
+            "description": "System shall support a static content mode via URL parameter or link."
         },
         {
             "id": "AC-053",
             "requirement_id": "FR-026",
             "requirement_title": "Numeric Input Handling",
-            "description": "The field shall accept numeric digits."
+            "description": "The system shall accept numeric input from the user."
         },
         {
             "id": "AC-054",
             "requirement_id": "FR-026",
             "requirement_title": "Numeric Input Handling",
-            "description": "The field shall support incrementing/decrementing via browser default controls."
+            "description": "The system shall support browser-native numeric increment/decrement controls."
         },
         {
             "id": "AC-055",
             "requirement_id": "FR-027",
             "requirement_title": "Horizontal Slider Interaction",
-            "description": "Slider value must update when moved via mouse drag."
+            "description": "Slider value updates immediately upon movement."
         },
         {
             "id": "AC-056",
             "requirement_id": "FR-027",
             "requirement_title": "Horizontal Slider Interaction",
-            "description": "Slider value must update when moved via keyboard arrows."
+            "description": "Slider supports both keyboard and mouse input methods."
         },
         {
             "id": "AC-057",
             "requirement_id": "FR-028",
             "requirement_title": "Custom Context Menu",
-            "description": "Right-click within the designated area must display the custom menu."
+            "description": "Right-click action displays the custom context menu."
         },
         {
             "id": "AC-058",
             "requirement_id": "FR-028",
             "requirement_title": "Custom Context Menu",
-            "description": "Selecting the menu item must trigger a JavaScript alert."
+            "description": "Selecting the menu item triggers a JavaScript alert."
         },
         {
             "id": "AC-059",
             "requirement_id": "FR-029",
             "requirement_title": "Exit Intent Detection",
-            "description": "Modal window must appear when mouse exits the viewport."
+            "description": "Modal window appears when mouse exits the viewport."
         },
         {
             "id": "AC-060",
             "requirement_id": "FR-029",
             "requirement_title": "Exit Intent Detection",
-            "description": "Modal window must include a functional close control."
+            "description": "Modal window includes a functional close control."
         },
         {
             "id": "AC-061",
             "requirement_id": "FR-003",
             "requirement_title": "File Download",
-            "description": "Clicking a file link must initiate a browser download."
+            "description": "Clicking a file link triggers the browser download process."
         },
         {
             "id": "AC-062",
             "requirement_id": "FR-003",
             "requirement_title": "File Download",
-            "description": "The system must display a list of available files."
+            "description": "The system displays a list of available files for download."
         },
         {
             "id": "AC-063",
             "requirement_id": "FR-030",
             "requirement_title": "Password Retrieval",
-            "description": "The system must accept an email address input."
+            "description": "The system accepts an email address input."
         },
         {
             "id": "AC-064",
             "requirement_id": "FR-030",
             "requirement_title": "Password Retrieval",
-            "description": "Submitting the form must trigger the retrieval process."
+            "description": "The system initiates a retrieval process upon form submission."
         },
         {
             "id": "AC-065",
             "requirement_id": "FR-031",
             "requirement_title": "Geolocation Access",
-            "description": "The system must request access to user location upon button click."
+            "description": "The system requests permission to access user location."
         },
         {
             "id": "AC-066",
             "requirement_id": "FR-031",
             "requirement_title": "Geolocation Access",
-            "description": "The system must display latitude and longitude on the page."
+            "description": "The system displays latitude and longitude coordinates on the page."
         },
         {
             "id": "AC-067",
             "requirement_id": "FR-008",
             "requirement_title": "User Authentication",
-            "description": "System shall deny access when invalid credentials are provided."
+            "description": "System shall grant access to secure areas upon entry of valid username and password."
         },
         {
             "id": "AC-068",
             "requirement_id": "FR-008",
             "requirement_title": "User Authentication",
-            "description": "System shall display an error message upon failed authentication."
+            "description": "System shall deny access and display an error message when invalid credentials are provided."
         },
         {
             "id": "AC-069",
             "requirement_id": "FR-002",
             "requirement_title": "File Upload",
-            "description": "System shall handle file submission requests."
+            "description": "System shall process valid file uploads without crashing."
         },
         {
             "id": "AC-070",
             "requirement_id": "FR-002",
             "requirement_title": "File Upload",
-            "description": "System shall remain stable when processing unsupported file formats."
+            "description": "System shall handle submission attempts without a selected file gracefully."
         },
         {
             "id": "AC-071",
             "requirement_id": "FR-032",
             "requirement_title": "JavaScript Dialog Handling",
-            "description": "System shall render result output after dialog interaction."
+            "description": "System shall render result output after user interaction with dialogs."
         },
         {
             "id": "AC-072",
             "requirement_id": "FR-032",
             "requirement_title": "JavaScript Dialog Handling",
-            "description": "System shall maintain page functionality after dialog dismissal."
+            "description": "System shall remain functional after dialog dismissal or cancellation."
         },
         {
             "id": "AC-073",
             "requirement_id": "FR-027",
             "requirement_title": "Horizontal Slider Interaction",
-            "description": "Slider shall respond to both mouse drag and keyboard arrow inputs."
+            "description": "Slider shall respond to both keyboard and mouse interactions."
         },
         {
             "id": "AC-074",
             "requirement_id": "FR-027",
             "requirement_title": "Horizontal Slider Interaction",
-            "description": "Slider value shall not exceed the defined minimum or maximum limits."
+            "description": "Slider value shall clamp at the defined minimum and maximum limits."
         },
         {
             "id": "AC-075",
             "requirement_id": "FR-033",
             "requirement_title": "Infinite Scroll Content Loading",
-            "description": "System shall append new content sections automatically during scrolling."
+            "description": "System shall load new sections dynamically upon scrolling."
         },
         {
             "id": "AC-076",
             "requirement_id": "FR-033",
             "requirement_title": "Infinite Scroll Content Loading",
-            "description": "System shall cease content loading attempts when the end of the data source is reached."
+            "description": "System shall stop loading content gracefully when no further data is available."
         },
         {
             "id": "AC-077",
             "requirement_id": "FR-031",
             "requirement_title": "Geolocation Access",
-            "description": "System shall display an empty state or message when location permission is denied."
+            "description": "System shall handle denied location permissions without crashing."
         },
         {
             "id": "AC-078",
             "requirement_id": "FR-031",
             "requirement_title": "Geolocation Access",
-            "description": "System shall handle unavailable location services without triggering application crashes."
+            "description": "System shall display a message or empty state when location services are unavailable."
         },
         {
             "id": "AC-079",
             "requirement_id": "FR-034",
             "requirement_title": "Window Management",
-            "description": "System shall maintain base page functionality when a new window fails to open due to browser restrictions."
+            "description": "Base page shall remain functional if a new window fails to open."
         },
         {
             "id": "AC-080",
             "requirement_id": "FR-034",
             "requirement_title": "Window Management",
-            "description": "System shall successfully trigger the opening of a new window via user interaction."
+            "description": "System shall attempt to open a new window upon user action."
         }
     ],
     "positive_scenarios": [
@@ -739,9 +739,9 @@
                 "Navigate to /login",
                 "Enter valid username",
                 "Enter valid password",
-                "Submit login form"
+                "Submit form"
             ],
-            "expected_result": "User is authenticated and redirected to secure area."
+            "expected_result": "User is authenticated and redirected to the secure area."
         },
         {
             "id": "POS-002",
@@ -766,20 +766,20 @@
                 "Select a valid file",
                 "Click upload"
             ],
-            "expected_result": "File is successfully uploaded and confirmation is displayed."
+            "expected_result": "System displays confirmation of file upload."
         },
         {
             "id": "POS-004",
             "requirement_id": "FR-002",
             "requirement_title": "File Upload",
             "scenario_type": "POSITIVE",
-            "title": "Verify Uploaded File Name",
+            "title": "Upload File with Standard Extension",
             "steps": [
                 "Navigate to /upload",
-                "Select a file",
+                "Select a .txt file",
                 "Click upload"
             ],
-            "expected_result": "The system displays the name of the uploaded file."
+            "expected_result": "System processes the file successfully."
         },
         {
             "id": "POS-005",
@@ -791,20 +791,19 @@
                 "Navigate to /download",
                 "Click on a file link"
             ],
-            "expected_result": "The file download process initiates."
+            "expected_result": "File download initiates on the client browser."
         },
         {
             "id": "POS-006",
             "requirement_id": "FR-003",
             "requirement_title": "File Download",
             "scenario_type": "POSITIVE",
-            "title": "Verify File Integrity",
+            "title": "Download Multiple Files",
             "steps": [
                 "Navigate to /download",
-                "Download a file",
-                "Compare downloaded file with source"
+                "Click on multiple file links sequentially"
             ],
-            "expected_result": "The downloaded file matches the source file."
+            "expected_result": "All selected files are downloaded successfully."
         },
         {
             "id": "POS-007",
@@ -813,10 +812,9 @@
             "scenario_type": "POSITIVE",
             "title": "Verify Home Page Content",
             "steps": [
-                "Navigate to the base URL",
-                "Observe page headings and list of links"
+                "Navigate to the root URL"
             ],
-            "expected_result": "Page displays 'Welcome to the-internet', 'Available Examples', and a list of hyperlinks."
+            "expected_result": "Page displays 'Welcome to the-internet' heading and list of example links."
         },
         {
             "id": "POS-008",
@@ -825,37 +823,13 @@
             "scenario_type": "POSITIVE",
             "title": "Navigate to Example Page",
             "steps": [
-                "Navigate to the base URL",
-                "Click on an example hyperlink"
+                "Navigate to the root URL",
+                "Click on an example link"
             ],
-            "expected_result": "User is redirected to the corresponding example page."
+            "expected_result": "User is redirected to the selected example page."
         },
         {
             "id": "POS-009",
-            "requirement_id": "FR-005",
-            "requirement_title": "Footer Attribution",
-            "scenario_type": "POSITIVE",
-            "title": "Verify Footer Presence",
-            "steps": [
-                "Navigate to an example page",
-                "Scroll to the bottom of the page"
-            ],
-            "expected_result": "Footer text 'Powered by Elemental Selenium' is visible."
-        },
-        {
-            "id": "POS-010",
-            "requirement_id": "FR-005",
-            "requirement_title": "Footer Attribution",
-            "scenario_type": "POSITIVE",
-            "title": "Verify Footer Consistency",
-            "steps": [
-                "Navigate to multiple example pages",
-                "Check footer on each page"
-            ],
-            "expected_result": "Footer text 'Powered by Elemental Selenium' is present on all pages."
-        },
-        {
-            "id": "POS-011",
             "requirement_id": "FR-006",
             "requirement_title": "Checkbox State Toggle",
             "scenario_type": "POSITIVE",
@@ -867,7 +841,7 @@
             "expected_result": "Checkbox state changes to checked."
         },
         {
-            "id": "POS-012",
+            "id": "POS-010",
             "requirement_id": "FR-006",
             "requirement_title": "Checkbox State Toggle",
             "scenario_type": "POSITIVE",
@@ -879,7 +853,7 @@
             "expected_result": "Checkbox state changes to unchecked."
         },
         {
-            "id": "POS-013",
+            "id": "POS-011",
             "requirement_id": "FR-007",
             "requirement_title": "Successful Login",
             "scenario_type": "POSITIVE",
@@ -893,18 +867,31 @@
             "expected_result": "User is granted access to the secure area."
         },
         {
-            "id": "POS-014",
+            "id": "POS-012",
             "requirement_id": "FR-007",
             "requirement_title": "Successful Login",
             "scenario_type": "POSITIVE",
-            "title": "Verify Login Page Elements",
+            "title": "Verify Footer Presence",
             "steps": [
                 "Navigate to /login"
             ],
-            "expected_result": "Username field, Password field, and Login button are displayed."
+            "expected_result": "Footer 'Powered by Elemental Selenium' is visible."
         },
         {
-            "id": "POS-015",
+            "id": "POS-013",
+            "requirement_id": "FR-008",
+            "requirement_title": "User Authentication",
+            "scenario_type": "POSITIVE",
+            "title": "No Error Message on Success",
+            "steps": [
+                "Navigate to /login",
+                "Enter valid credentials",
+                "Click Login"
+            ],
+            "expected_result": "No error message is displayed."
+        },
+        {
+            "id": "POS-014",
             "requirement_id": "FR-010",
             "requirement_title": "Dropdown Selection",
             "scenario_type": "POSITIVE",
@@ -917,7 +904,33 @@
             "expected_result": "Dropdown displays Option 1."
         },
         {
+            "id": "POS-015",
+            "requirement_id": "FR-010",
+            "requirement_title": "Dropdown Selection",
+            "scenario_type": "POSITIVE",
+            "title": "Select Option 2",
+            "steps": [
+                "Navigate to /dropdown",
+                "Click dropdown",
+                "Select Option 2"
+            ],
+            "expected_result": "Dropdown displays Option 2."
+        },
+        {
             "id": "POS-016",
+            "requirement_id": "FR-002",
+            "requirement_title": "File Upload",
+            "scenario_type": "POSITIVE",
+            "title": "Drag and Drop File Upload",
+            "steps": [
+                "Navigate to /upload",
+                "Drag and drop file into area",
+                "Click Upload"
+            ],
+            "expected_result": "System accepts the file and confirms upload."
+        },
+        {
+            "id": "POS-017",
             "requirement_id": "FR-011",
             "requirement_title": "Basic Alert Trigger",
             "scenario_type": "POSITIVE",
@@ -926,10 +939,10 @@
                 "Navigate to /javascript_alerts",
                 "Click the alert trigger button"
             ],
-            "expected_result": "JavaScript alert dialog is displayed."
+            "expected_result": "A JavaScript alert dialog is displayed."
         },
         {
-            "id": "POS-017",
+            "id": "POS-018",
             "requirement_id": "FR-011",
             "requirement_title": "Basic Alert Trigger",
             "scenario_type": "POSITIVE",
@@ -938,34 +951,34 @@
                 "Trigger alert",
                 "Click OK on the alert"
             ],
-            "expected_result": "Alert is dismissed and result area updates."
-        },
-        {
-            "id": "POS-018",
-            "requirement_id": "FR-012",
-            "requirement_title": "Confirm and Prompt Triggers",
-            "scenario_type": "POSITIVE",
-            "title": "Trigger Confirm Dialog",
-            "steps": [
-                "Navigate to /javascript_alerts",
-                "Click confirm trigger"
-            ],
-            "expected_result": "Confirm dialog is displayed."
+            "expected_result": "The alert dialog closes and the result area updates."
         },
         {
             "id": "POS-019",
             "requirement_id": "FR-012",
             "requirement_title": "Confirm and Prompt Triggers",
             "scenario_type": "POSITIVE",
-            "title": "Trigger Prompt Dialog",
+            "title": "Trigger Confirm Dialog",
             "steps": [
                 "Navigate to /javascript_alerts",
-                "Click prompt trigger"
+                "Click the confirm trigger button"
             ],
-            "expected_result": "Prompt dialog is displayed."
+            "expected_result": "A JavaScript confirm dialog is displayed."
         },
         {
             "id": "POS-020",
+            "requirement_id": "FR-012",
+            "requirement_title": "Confirm and Prompt Triggers",
+            "scenario_type": "POSITIVE",
+            "title": "Trigger Prompt Dialog",
+            "steps": [
+                "Navigate to /javascript_alerts",
+                "Click the prompt trigger button"
+            ],
+            "expected_result": "A JavaScript prompt dialog is displayed."
+        },
+        {
+            "id": "POS-021",
             "requirement_id": "FR-013",
             "requirement_title": "Drag and Drop Example Rendering",
             "scenario_type": "POSITIVE",
@@ -973,32 +986,32 @@
             "steps": [
                 "Navigate to /drag_and_drop"
             ],
-            "expected_result": "Drag and drop region is rendered on the page."
-        },
-        {
-            "id": "POS-021",
-            "requirement_id": "FR-013",
-            "requirement_title": "Drag and Drop Example Rendering",
-            "scenario_type": "POSITIVE",
-            "title": "Verify Page Content",
-            "steps": [
-                "Navigate to /drag_and_drop"
-            ],
-            "expected_result": "Page displays 'Powered by Elemental Selenium' text."
+            "expected_result": "The drag-and-drop region is rendered on the page."
         },
         {
             "id": "POS-022",
-            "requirement_id": "FR-014",
-            "requirement_title": "Data Tables Rendering",
+            "requirement_id": "FR-013",
+            "requirement_title": "Drag and Drop Example Rendering",
             "scenario_type": "POSITIVE",
-            "title": "Verify Table Headers",
+            "title": "Verify Drag and Drop Content",
             "steps": [
-                "Navigate to /tables"
+                "Navigate to /drag_and_drop"
             ],
-            "expected_result": "Tables display correct column headers."
+            "expected_result": "The page displays the drag-and-drop powered by Elemental Selenium text."
         },
         {
             "id": "POS-023",
+            "requirement_id": "FR-014",
+            "requirement_title": "Data Tables Rendering",
+            "scenario_type": "POSITIVE",
+            "title": "Verify Table Columns",
+            "steps": [
+                "Navigate to /tables"
+            ],
+            "expected_result": "Tables display headers: Last Name, First Name, Due, Web Site, Action."
+        },
+        {
+            "id": "POS-024",
             "requirement_id": "FR-014",
             "requirement_title": "Data Tables Rendering",
             "scenario_type": "POSITIVE",
@@ -1006,10 +1019,10 @@
             "steps": [
                 "Navigate to /tables"
             ],
-            "expected_result": "Tables contain the expected user data rows."
+            "expected_result": "Tables display the expected user rows."
         },
         {
-            "id": "POS-024",
+            "id": "POS-025",
             "requirement_id": "FR-015",
             "requirement_title": "Row Actions Representation",
             "scenario_type": "POSITIVE",
@@ -1017,10 +1030,10 @@
             "steps": [
                 "Navigate to /tables"
             ],
-            "expected_result": "Edit control is visible in every row."
+            "expected_result": "An edit control is present in each row."
         },
         {
-            "id": "POS-025",
+            "id": "POS-026",
             "requirement_id": "FR-015",
             "requirement_title": "Row Actions Representation",
             "scenario_type": "POSITIVE",
@@ -1028,10 +1041,10 @@
             "steps": [
                 "Navigate to /tables"
             ],
-            "expected_result": "Delete control is visible in every row."
+            "expected_result": "A delete control is present in each row."
         },
         {
-            "id": "POS-026",
+            "id": "POS-027",
             "requirement_id": "FR-016",
             "requirement_title": "Notification Message Rendering",
             "scenario_type": "POSITIVE",
@@ -1039,10 +1052,10 @@
             "steps": [
                 "Navigate to /notification_message_rendered"
             ],
-            "expected_result": "Notification message is displayed above the heading."
+            "expected_result": "A notification message is displayed above the heading."
         },
         {
-            "id": "POS-027",
+            "id": "POS-028",
             "requirement_id": "FR-016",
             "requirement_title": "Notification Message Rendering",
             "scenario_type": "POSITIVE",
@@ -1050,33 +1063,34 @@
             "steps": [
                 "Navigate to /notification_message_rendered"
             ],
-            "expected_result": "Heading 'Notification Message' is displayed."
-        },
-        {
-            "id": "POS-028",
-            "requirement_id": "FR-017",
-            "requirement_title": "Load New Notification Message",
-            "scenario_type": "POSITIVE",
-            "title": "Load New Message Successfully",
-            "steps": [
-                "Navigate to /notification_message_rendered",
-                "Click 'Click here to load a new message'"
-            ],
-            "expected_result": "A new notification message is displayed."
+            "expected_result": "The page displays the heading Notification Message."
         },
         {
             "id": "POS-029",
             "requirement_id": "FR-017",
             "requirement_title": "Load New Notification Message",
             "scenario_type": "POSITIVE",
-            "title": "Verify Multiple Message Loads",
+            "title": "Load New Message Successfully",
             "steps": [
-                "Click load message link multiple times"
+                "Navigate to /notification_message_rendered",
+                "Click the load new message link"
             ],
-            "expected_result": "System continues to display messages without error."
+            "expected_result": "A new notification message is displayed."
         },
         {
             "id": "POS-030",
+            "requirement_id": "FR-017",
+            "requirement_title": "Load New Notification Message",
+            "scenario_type": "POSITIVE",
+            "title": "Verify Message Variation",
+            "steps": [
+                "Navigate to /notification_message_rendered",
+                "Click the load new message link multiple times"
+            ],
+            "expected_result": "The system displays different notification messages."
+        },
+        {
+            "id": "POS-031",
             "requirement_id": "FR-018",
             "requirement_title": "Entry Ad Display on First Load",
             "scenario_type": "POSITIVE",
@@ -1084,10 +1098,10 @@
             "steps": [
                 "Navigate to /entry_ad"
             ],
-            "expected_result": "Advertisement modal is displayed."
+            "expected_result": "An advertisement modal is displayed."
         },
         {
-            "id": "POS-031",
+            "id": "POS-032",
             "requirement_id": "FR-018",
             "requirement_title": "Entry Ad Display on First Load",
             "scenario_type": "POSITIVE",
@@ -1095,38 +1109,38 @@
             "steps": [
                 "Navigate to /entry_ad"
             ],
-            "expected_result": "Ad is clearly distinguishable from background."
-        },
-        {
-            "id": "POS-032",
-            "requirement_id": "FR-019",
-            "requirement_title": "Close Ad and Prevent Reappearance",
-            "scenario_type": "POSITIVE",
-            "title": "Close Ad Successfully",
-            "steps": [
-                "Navigate to /entry_ad",
-                "Click Close"
-            ],
-            "expected_result": "Ad is dismissed."
+            "expected_result": "The ad is clearly distinguishable from the background."
         },
         {
             "id": "POS-033",
             "requirement_id": "FR-019",
             "requirement_title": "Close Ad and Prevent Reappearance",
             "scenario_type": "POSITIVE",
-            "title": "Verify Ad Suppression",
+            "title": "Close Ad Successfully",
             "steps": [
-                "Close ad",
-                "Reload page"
+                "Navigate to /entry_ad",
+                "Click the Close button"
             ],
-            "expected_result": "Ad does not appear on reload."
+            "expected_result": "The ad is dismissed from view."
         },
         {
             "id": "POS-034",
+            "requirement_id": "FR-019",
+            "requirement_title": "Close Ad and Prevent Reappearance",
+            "scenario_type": "POSITIVE",
+            "title": "Verify Ad Suppression",
+            "steps": [
+                "Close the ad",
+                "Reload the page"
+            ],
+            "expected_result": "The ad does not reappear."
+        },
+        {
+            "id": "POS-035",
             "requirement_id": "FR-020",
             "requirement_title": "Ad Re-enablement",
             "scenario_type": "POSITIVE",
-            "title": "Re-enable Ad Successfully",
+            "title": "Re-enable Closed Ad",
             "steps": [
                 "Navigate to /entry_ad",
                 "Close the ad",
@@ -1136,159 +1150,108 @@
             "expected_result": "The ad is displayed on the page."
         },
         {
-            "id": "POS-035",
+            "id": "POS-036",
             "requirement_id": "FR-020",
             "requirement_title": "Ad Re-enablement",
             "scenario_type": "POSITIVE",
-            "title": "Verify Ad Remains Closed",
+            "title": "Verify Ad Persistence",
             "steps": [
-                "Navigate to /entry_ad",
-                "Close the ad",
-                "Refresh the page"
+                "Re-enable the ad",
+                "Navigate away and return to /entry_ad"
             ],
-            "expected_result": "The ad is not displayed."
-        },
-        {
-            "id": "POS-036",
-            "requirement_id": "FR-022",
-            "requirement_title": "Add Element Action",
-            "scenario_type": "POSITIVE",
-            "title": "Add Single Element",
-            "steps": [
-                "Navigate to /add_remove_elements/",
-                "Click Add Element"
-            ],
-            "expected_result": "A new element appears on the page."
+            "expected_result": "The ad is displayed on page load."
         },
         {
             "id": "POS-037",
             "requirement_id": "FR-022",
-            "requirement_title": "Add Element Action",
+            "requirement_title": "Dynamic Element Management",
             "scenario_type": "POSITIVE",
             "title": "Add Multiple Elements",
             "steps": [
                 "Navigate to /add_remove_elements/",
-                "Click Add Element three times"
+                "Click Add Element button three times"
             ],
-            "expected_result": "Three new elements appear on the page."
+            "expected_result": "Three new elements are added to the page."
         },
         {
             "id": "POS-038",
-            "requirement_id": "FR-023",
-            "requirement_title": "Remove Added Elements",
+            "requirement_id": "FR-022",
+            "requirement_title": "Dynamic Element Management",
             "scenario_type": "POSITIVE",
-            "title": "Remove Existing Element",
+            "title": "Remove Added Element",
             "steps": [
-                "Navigate to /add_remove_elements/",
-                "Click Add Element",
+                "Add an element",
                 "Click the delete control on the added element"
             ],
-            "expected_result": "The element is removed from the page."
+            "expected_result": "The element is removed from the DOM."
         },
         {
             "id": "POS-039",
-            "requirement_id": "FR-023",
-            "requirement_title": "Remove Added Elements",
-            "scenario_type": "POSITIVE",
-            "title": "Remove Multiple Elements",
-            "steps": [
-                "Navigate to /add_remove_elements/",
-                "Click Add Element twice",
-                "Click delete on both elements"
-            ],
-            "expected_result": "All added elements are removed."
-        },
-        {
-            "id": "POS-040",
             "requirement_id": "FR-024",
-            "requirement_title": "Hover-to-Reveal Behavior",
+            "requirement_title": "Hover Detail Reveal",
             "scenario_type": "POSITIVE",
             "title": "Reveal Details on Hover",
             "steps": [
                 "Navigate to /hovers",
-                "Hover over user image"
+                "Hover over a user image"
             ],
-            "expected_result": "User name and profile link are displayed."
+            "expected_result": "User name and View profile link are displayed."
         },
         {
-            "id": "POS-041",
+            "id": "POS-040",
             "requirement_id": "FR-024",
-            "requirement_title": "Hover-to-Reveal Behavior",
+            "requirement_title": "Hover Detail Reveal",
             "scenario_type": "POSITIVE",
             "title": "Hide Details on Mouse Out",
             "steps": [
-                "Navigate to /hovers",
-                "Hover over user image",
-                "Move mouse away from image"
+                "Hover over a user image",
+                "Move mouse away from the image"
             ],
-            "expected_result": "User name and profile link are hidden."
+            "expected_result": "User details are hidden."
         },
         {
-            "id": "POS-042",
-            "requirement_id": "FR-025",
-            "requirement_title": "Dynamic Content Refresh",
-            "scenario_type": "POSITIVE",
-            "title": "Refresh Content",
-            "steps": [
-                "Navigate to /dynamic_content",
-                "Refresh page"
-            ],
-            "expected_result": "Content changes."
-        },
-        {
-            "id": "POS-043",
-            "requirement_id": "FR-025",
-            "requirement_title": "Dynamic Content Refresh",
-            "scenario_type": "POSITIVE",
-            "title": "Load Static Content",
-            "steps": [
-                "Navigate to /dynamic_content?with_content=static"
-            ],
-            "expected_result": "Content remains static."
-        },
-        {
-            "id": "POS-044",
+            "id": "POS-041",
             "requirement_id": "FR-026",
             "requirement_title": "Numeric Input Handling",
             "scenario_type": "POSITIVE",
             "title": "Enter Valid Number",
             "steps": [
                 "Navigate to /inputs",
-                "Enter 123 in the number field"
+                "Enter a numeric value in the field"
             ],
-            "expected_result": "The value 123 is accepted."
+            "expected_result": "The value is accepted by the field."
         },
         {
-            "id": "POS-045",
+            "id": "POS-042",
             "requirement_id": "FR-026",
             "requirement_title": "Numeric Input Handling",
             "scenario_type": "POSITIVE",
             "title": "Use Increment Control",
             "steps": [
                 "Navigate to /inputs",
-                "Click up arrow"
+                "Click the up arrow"
             ],
-            "expected_result": "The number increments."
+            "expected_result": "The numeric value increases."
         },
         {
-            "id": "POS-046",
+            "id": "POS-043",
             "requirement_id": "FR-027",
             "requirement_title": "Horizontal Slider Interaction",
             "scenario_type": "POSITIVE",
-            "title": "Update Slider Value via Mouse",
+            "title": "Adjust Slider via Mouse",
             "steps": [
                 "Navigate to slider page",
                 "Click and drag the slider handle",
-                "Release the slider"
+                "Release the handle"
             ],
             "expected_result": "The value indicator updates to reflect the new position."
         },
         {
-            "id": "POS-047",
+            "id": "POS-044",
             "requirement_id": "FR-027",
             "requirement_title": "Horizontal Slider Interaction",
             "scenario_type": "POSITIVE",
-            "title": "Update Slider Value via Keyboard",
+            "title": "Adjust Slider via Keyboard",
             "steps": [
                 "Navigate to slider page",
                 "Focus on the slider",
@@ -1297,31 +1260,55 @@
             "expected_result": "The value indicator increments."
         },
         {
-            "id": "POS-048",
+            "id": "POS-045",
             "requirement_id": "FR-028",
             "requirement_title": "Custom Context Menu",
             "scenario_type": "POSITIVE",
-            "title": "Trigger Custom Menu",
+            "title": "Trigger Context Menu",
             "steps": [
                 "Navigate to context menu page",
-                "Right-click in the box area"
+                "Right-click in the designated box area"
             ],
-            "expected_result": "Custom context menu appears."
+            "expected_result": "Custom context menu is displayed."
         },
         {
-            "id": "POS-049",
+            "id": "POS-046",
             "requirement_id": "FR-028",
             "requirement_title": "Custom Context Menu",
             "scenario_type": "POSITIVE",
             "title": "Select Menu Item",
             "steps": [
-                "Right-click to open menu",
-                "Click the custom menu item"
+                "Open custom context menu",
+                "Click the 'the-internet' menu item"
             ],
-            "expected_result": "JavaScript alert is displayed."
+            "expected_result": "A JavaScript alert is displayed."
         },
         {
-            "id": "POS-050",
+            "id": "POS-047",
+            "requirement_id": "FR-029",
+            "requirement_title": "Exit Intent Detection",
+            "scenario_type": "POSITIVE",
+            "title": "Trigger Modal on Exit",
+            "steps": [
+                "Navigate to exit intent page",
+                "Move mouse cursor outside the viewport"
+            ],
+            "expected_result": "Modal window is displayed."
+        },
+        {
+            "id": "POS-048",
+            "requirement_id": "FR-029",
+            "requirement_title": "Exit Intent Detection",
+            "scenario_type": "POSITIVE",
+            "title": "Close Modal",
+            "steps": [
+                "Trigger exit intent modal",
+                "Click the Close control"
+            ],
+            "expected_result": "Modal window is dismissed."
+        },
+        {
+            "id": "POS-049",
             "requirement_id": "FR-003",
             "requirement_title": "File Download",
             "scenario_type": "POSITIVE",
@@ -1333,7 +1320,7 @@
             "expected_result": "Browser initiates file download."
         },
         {
-            "id": "POS-051",
+            "id": "POS-050",
             "requirement_id": "FR-003",
             "requirement_title": "File Download",
             "scenario_type": "POSITIVE",
@@ -1344,66 +1331,137 @@
             "expected_result": "List of files is visible."
         },
         {
-            "id": "POS-052",
-            "requirement_id": "FR-031",
-            "requirement_title": "Geolocation Access",
+            "id": "POS-051",
+            "requirement_id": "FR-030",
+            "requirement_title": "Password Retrieval",
             "scenario_type": "POSITIVE",
-            "title": "Retrieve Location",
+            "title": "Submit Valid Email",
             "steps": [
-                "Navigate to geolocation page",
-                "Click 'Where am I?' button"
+                "Navigate to forgot password page",
+                "Enter valid email",
+                "Click Retrieve password"
             ],
-            "expected_result": "Latitude and longitude are displayed."
+            "expected_result": "System processes the request."
+        },
+        {
+            "id": "POS-052",
+            "requirement_id": "FR-030",
+            "requirement_title": "Password Retrieval",
+            "scenario_type": "POSITIVE",
+            "title": "Verify Form Elements",
+            "steps": [
+                "Navigate to forgot password page"
+            ],
+            "expected_result": "Email field and button are visible."
         },
         {
             "id": "POS-053",
             "requirement_id": "FR-031",
             "requirement_title": "Geolocation Access",
             "scenario_type": "POSITIVE",
-            "title": "Grant Permission",
+            "title": "Get Location",
             "steps": [
-                "Click 'Where am I?'",
-                "Accept browser location prompt"
+                "Navigate to geolocation page",
+                "Click Where am I button"
             ],
-            "expected_result": "Coordinates appear on screen."
+            "expected_result": "Latitude and longitude are displayed."
         },
         {
             "id": "POS-054",
-            "requirement_id": "FR-032",
-            "requirement_title": "JavaScript Dialog Handling",
+            "requirement_id": "FR-031",
+            "requirement_title": "Geolocation Access",
             "scenario_type": "POSITIVE",
-            "title": "Handle Alert Dialog",
+            "title": "Verify Button Presence",
             "steps": [
-                "Navigate to /javascript_alerts",
-                "Trigger alert",
-                "Dismiss alert"
+                "Navigate to geolocation page"
             ],
-            "expected_result": "Result output is rendered on the page."
+            "expected_result": "Where am I button is visible."
         },
         {
             "id": "POS-055",
-            "requirement_id": "FR-027",
-            "requirement_title": "Horizontal Slider Interaction",
+            "requirement_id": "FR-032",
+            "requirement_title": "JavaScript Dialog Handling",
             "scenario_type": "POSITIVE",
-            "title": "Adjust Slider via Mouse",
+            "title": "Confirm Dialog Acceptance",
             "steps": [
-                "Navigate to /horizontal_slider",
-                "Click and drag the slider handle to a new position",
-                "Release the mouse"
+                "Navigate to /javascript_alerts",
+                "Trigger confirm dialog",
+                "Click OK"
             ],
-            "expected_result": "Slider value updates to the selected position."
+            "expected_result": "Result output is updated to reflect acceptance."
         },
         {
             "id": "POS-056",
             "requirement_id": "FR-033",
             "requirement_title": "Infinite Scroll Content Loading",
             "scenario_type": "POSITIVE",
-            "title": "Load Additional Content",
+            "title": "Scroll to Load Content",
             "steps": [
                 "Navigate to /infinite_scroll",
                 "Scroll to the bottom of the page"
             ],
-            "expected_result": "New content sections are dynamically appended to the page."
+            "expected_result": "New content sections are appended to the page."
+        },
+        {
+            "id": "POS-057",
+            "requirement_id": "FR-033",
+            "requirement_title": "Infinite Scroll Content Loading",
+            "scenario_type": "POSITIVE",
+            "title": "Maintain Page Responsiveness",
+            "steps": [
+                "Navigate to /infinite_scroll",
+                "Perform rapid scrolling"
+            ],
+            "expected_result": "Page remains responsive without critical errors."
+        },
+        {
+            "id": "POS-058",
+            "requirement_id": "FR-031",
+            "requirement_title": "Geolocation Access",
+            "scenario_type": "POSITIVE",
+            "title": "Allow Location Access",
+            "steps": [
+                "Navigate to /geolocation",
+                "Click the button to get location",
+                "Grant location permission in browser"
+            ],
+            "expected_result": "Latitude and Longitude coordinates are displayed."
+        },
+        {
+            "id": "POS-059",
+            "requirement_id": "FR-031",
+            "requirement_title": "Geolocation Access",
+            "scenario_type": "POSITIVE",
+            "title": "Handle Unavailable Location",
+            "steps": [
+                "Navigate to /geolocation",
+                "Simulate location service unavailability"
+            ],
+            "expected_result": "System displays a message or empty coordinates."
+        },
+        {
+            "id": "POS-060",
+            "requirement_id": "FR-034",
+            "requirement_title": "Window Management",
+            "scenario_type": "POSITIVE",
+            "title": "Open New Window",
+            "steps": [
+                "Navigate to /windows",
+                "Click the link to open a new window"
+            ],
+            "expected_result": "A new window opens successfully."
+        },
+        {
+            "id": "POS-061",
+            "requirement_id": "FR-034",
+            "requirement_title": "Window Management",
+            "scenario_type": "POSITIVE",
+            "title": "Base Page Functionality",
+            "steps": [
+                "Navigate to /windows",
+                "Verify base page is interactive"
+            ],
+            "expected_result": "Base page remains functional."
         }
     ],
     "negative_scenarios": [
@@ -1417,9 +1475,9 @@
                 "Navigate to /login",
                 "Enter invalid username",
                 "Enter invalid password",
-                "Submit login form"
+                "Submit form"
             ],
-            "expected_result": "User remains on login page with error notification."
+            "expected_result": "User remains on the login page with an error notification."
         },
         {
             "id": "NEG-002",
@@ -1431,7 +1489,7 @@
                 "Navigate to /upload",
                 "Click upload without selecting a file"
             ],
-            "expected_result": "System displays an error or remains on the page."
+            "expected_result": "System displays an error or prevents submission."
         },
         {
             "id": "NEG-003",
@@ -1441,83 +1499,48 @@
             "title": "Download Non-Existent File",
             "steps": [
                 "Navigate to /download",
-                "Attempt to download a file that has been removed"
+                "Attempt to access a non-existent file path"
             ],
-            "expected_result": "System returns a 404 error or appropriate notification."
+            "expected_result": "System returns a 404 error."
         },
         {
             "id": "NEG-004",
-            "requirement_id": "FR-004",
-            "requirement_title": "Home Page Examples List",
-            "scenario_type": "NEGATIVE",
-            "title": "Access Non-Existent Path",
-            "steps": [
-                "Navigate to a non-existent URL path on the domain"
-            ],
-            "expected_result": "System returns a 404 error or appropriate error page."
-        },
-        {
-            "id": "NEG-005",
-            "requirement_id": "FR-005",
-            "requirement_title": "Footer Attribution",
-            "scenario_type": "NEGATIVE",
-            "title": "Verify Footer Absence on Invalid Page",
-            "steps": [
-                "Navigate to a page not containing the footer"
-            ],
-            "expected_result": "Footer is not displayed."
-        },
-        {
-            "id": "NEG-006",
-            "requirement_id": "FR-006",
-            "requirement_title": "Checkbox State Toggle",
-            "scenario_type": "NEGATIVE",
-            "title": "Interact with Disabled Checkbox",
-            "steps": [
-                "Navigate to /checkboxes",
-                "Attempt to click a disabled checkbox"
-            ],
-            "expected_result": "Checkbox state remains unchanged."
-        },
-        {
-            "id": "NEG-007",
             "requirement_id": "FR-009",
             "requirement_title": "Error Handling for Invalid Credentials",
             "scenario_type": "NEGATIVE",
-            "title": "Login With Incorrect Credentials",
+            "title": "Verify No Navigation on Failure",
             "steps": [
                 "Navigate to /login",
-                "Enter invalid username or password",
+                "Enter invalid credentials",
                 "Click Login"
             ],
-            "expected_result": "Error message is displayed and user remains on login page."
+            "expected_result": "System does not navigate to the secure area."
         },
         {
-            "id": "NEG-008",
+            "id": "NEG-005",
             "requirement_id": "FR-010",
             "requirement_title": "Dropdown Selection",
             "scenario_type": "NEGATIVE",
             "title": "Attempt Selection Without Interaction",
             "steps": [
-                "Navigate to /dropdown",
-                "Verify default prompt"
+                "Navigate to /dropdown"
             ],
-            "expected_result": "No error is triggered."
+            "expected_result": "Dropdown remains at default prompt."
         },
         {
-            "id": "NEG-009",
+            "id": "NEG-006",
             "requirement_id": "FR-002",
             "requirement_title": "File Upload",
             "scenario_type": "NEGATIVE",
             "title": "Upload Without File Selection",
             "steps": [
                 "Navigate to /upload",
-                "Click Upload without selecting a file"
+                "Click Upload"
             ],
-            "expected_result": "Browser default behavior applies."
+            "expected_result": "Browser default file input behavior applies."
         },
         {
-            "id": "NEG-010",
+            "id": "NEG-007",
             "requirement_id": "FR-011",
             "requirement_title": "Basic Alert Trigger",
             "scenario_type": "NEGATIVE",
@@ -1525,10 +1548,10 @@
             "steps": [
                 "Navigate to /javascript_alerts"
             ],
-            "expected_result": "No alert is displayed until button is clicked."
+            "expected_result": "No alert dialog is displayed."
         },
         {
-            "id": "NEG-011",
+            "id": "NEG-008",
             "requirement_id": "FR-012",
             "requirement_title": "Confirm and Prompt Triggers",
             "scenario_type": "NEGATIVE",
@@ -1536,211 +1559,201 @@
             "steps": [
                 "Navigate to /javascript_alerts"
             ],
-            "expected_result": "No dialogs are displayed until buttons are clicked."
+            "expected_result": "No confirm or prompt dialogs are displayed."
         },
         {
-            "id": "NEG-012",
+            "id": "NEG-009",
             "requirement_id": "FR-013",
             "requirement_title": "Drag and Drop Example Rendering",
             "scenario_type": "NEGATIVE",
-            "title": "Verify No Error on Load",
+            "title": "Verify Missing Drag and Drop Region",
             "steps": [
-                "Navigate to /drag_and_drop"
+                "Navigate to a different page"
             ],
-            "expected_result": "Page loads without runtime errors."
+            "expected_result": "The drag-and-drop region is not present."
         },
         {
-            "id": "NEG-013",
+            "id": "NEG-010",
             "requirement_id": "FR-014",
             "requirement_title": "Data Tables Rendering",
             "scenario_type": "NEGATIVE",
-            "title": "Verify No Validation on Static Data",
+            "title": "Verify Missing Table Data",
             "steps": [
                 "Navigate to /tables"
             ],
-            "expected_result": "No validation errors occur for static data."
+            "expected_result": "The system does not display empty tables if data is available."
         },
         {
-            "id": "NEG-014",
+            "id": "NEG-011",
             "requirement_id": "FR-015",
             "requirement_title": "Row Actions Representation",
             "scenario_type": "NEGATIVE",
-            "title": "Verify No Action Execution",
+            "title": "Verify Missing Action Controls",
             "steps": [
                 "Navigate to /tables"
             ],
-            "expected_result": "No unexpected behavior occurs on page load."
+            "expected_result": "Action controls are not missing from any row."
         },
         {
-            "id": "NEG-015",
+            "id": "NEG-012",
             "requirement_id": "FR-016",
             "requirement_title": "Notification Message Rendering",
             "scenario_type": "NEGATIVE",
-            "title": "Verify No Crash on Load",
+            "title": "Verify Missing Notification",
             "steps": [
-                "Navigate to /notification_message_rendered"
+                "Navigate to a different page"
             ],
-            "expected_result": "Page loads without runtime errors."
+            "expected_result": "No notification message is displayed."
         },
         {
-            "id": "NEG-016",
+            "id": "NEG-013",
             "requirement_id": "FR-017",
             "requirement_title": "Load New Notification Message",
             "scenario_type": "NEGATIVE",
-            "title": "Verify Stability on Load Failure",
+            "title": "Verify System Stability on Load Failure",
             "steps": [
-                "Click load message link"
+                "Navigate to /notification_message_rendered",
+                "Simulate load failure"
             ],
-            "expected_result": "System does not crash if message fails to load."
+            "expected_result": "The system does not crash or produce runtime errors."
         },
         {
-            "id": "NEG-017",
+            "id": "NEG-014",
             "requirement_id": "FR-018",
             "requirement_title": "Entry Ad Display on First Load",
             "scenario_type": "NEGATIVE",
-            "title": "Verify No Ad on Subsequent Load",
+            "title": "Verify Ad Absence After Close",
             "steps": [
-                "Close ad",
-                "Reload page"
+                "Close the ad",
+                "Navigate to /entry_ad"
             ],
-            "expected_result": "Ad does not appear."
+            "expected_result": "The ad is not displayed."
         },
         {
-            "id": "NEG-018",
+            "id": "NEG-015",
             "requirement_id": "FR-019",
             "requirement_title": "Close Ad and Prevent Reappearance",
             "scenario_type": "NEGATIVE",
-            "title": "Verify No Error on Close",
+            "title": "Verify Ad Reappearance After Close",
             "steps": [
-                "Click Close"
+                "Close the ad",
+                "Reload the page"
             ],
-            "expected_result": "No error messages are generated."
+            "expected_result": "The ad does not reappear."
         },
         {
-            "id": "NEG-019",
-            "requirement_id": "FR-021",
-            "requirement_title": "Random Typo Behavior",
+            "id": "NEG-016",
+            "requirement_id": "FR-020",
+            "requirement_title": "Ad Re-enablement",
             "scenario_type": "NEGATIVE",
-            "title": "Verify Non-Deterministic Output",
+            "title": "Re-enable Without Closing",
             "steps": [
-                "Navigate to /typos",
-                "Refresh page 10 times"
+                "Navigate to /entry_ad",
+                "Attempt to click re-enable link while ad is visible"
             ],
-            "expected_result": "The presence of typos varies across refreshes."
+            "expected_result": "No change in ad state occurs."
         },
         {
-            "id": "NEG-020",
+            "id": "NEG-017",
             "requirement_id": "FR-022",
-            "requirement_title": "Add Element Action",
+            "requirement_title": "Dynamic Element Management",
             "scenario_type": "NEGATIVE",
-            "title": "Remove Non-Existent Element",
+            "title": "Remove Non-existent Element",
             "steps": [
                 "Navigate to /add_remove_elements/",
-                "Attempt to click delete without adding elements"
+                "Attempt to trigger delete action without adding elements"
             ],
-            "expected_result": "No action occurs."
+            "expected_result": "No action is performed."
         },
         {
-            "id": "NEG-021",
-            "requirement_id": "FR-023",
-            "requirement_title": "Remove Added Elements",
-            "scenario_type": "NEGATIVE",
-            "title": "Remove Element Twice",
-            "steps": [
-                "Navigate to /add_remove_elements/",
-                "Add one element",
-                "Click delete",
-                "Click delete again"
-            ],
-            "expected_result": "No error occurs; element is already gone."
-        },
-        {
-            "id": "NEG-022",
-            "requirement_id": "FR-024",
-            "requirement_title": "Hover-to-Reveal Behavior",
-            "scenario_type": "NEGATIVE",
-            "title": "Hover Outside Image Area",
-            "steps": [
-                "Navigate to /hovers",
-                "Hover over empty space between images"
-            ],
-            "expected_result": "No user details are revealed."
-        },
-        {
-            "id": "NEG-023",
-            "requirement_id": "FR-025",
-            "requirement_title": "Dynamic Content Refresh",
-            "scenario_type": "NEGATIVE",
-            "title": "Refresh Static Content",
-            "steps": [
-                "Navigate to /dynamic_content?with_content=static",
-                "Refresh page"
-            ],
-            "expected_result": "Content remains static."
-        },
-        {
-            "id": "NEG-024",
+            "id": "NEG-018",
             "requirement_id": "FR-026",
             "requirement_title": "Numeric Input Handling",
             "scenario_type": "NEGATIVE",
-            "title": "Enter Non-Numeric Characters",
+            "title": "Enter Non-numeric Characters",
             "steps": [
                 "Navigate to /inputs",
-                "Enter 'abc'"
+                "Enter alphabetic characters"
             ],
-            "expected_result": "Input is rejected or not displayed."
+            "expected_result": "Input is rejected or not processed as a number."
         },
         {
-            "id": "NEG-025",
+            "id": "NEG-019",
+            "requirement_id": "FR-027",
+            "requirement_title": "Horizontal Slider Interaction",
+            "scenario_type": "NEGATIVE",
+            "title": "Invalid Keyboard Input",
+            "steps": [
+                "Navigate to slider page",
+                "Focus on slider",
+                "Press non-arrow keys"
+            ],
+            "expected_result": "Slider value remains unchanged."
+        },
+        {
+            "id": "NEG-020",
             "requirement_id": "FR-028",
             "requirement_title": "Custom Context Menu",
             "scenario_type": "NEGATIVE",
-            "title": "Right-click Outside Box",
+            "title": "Left Click Interaction",
             "steps": [
                 "Navigate to context menu page",
-                "Right-click outside the designated box"
+                "Left-click in the box area"
             ],
-            "expected_result": "Custom context menu does not appear."
+            "expected_result": "Custom context menu is not triggered."
         },
         {
-            "id": "NEG-026",
+            "id": "NEG-021",
             "requirement_id": "FR-029",
             "requirement_title": "Exit Intent Detection",
             "scenario_type": "NEGATIVE",
-            "title": "Mouse Remains in Viewport",
+            "title": "Mouse Movement Inside Viewport",
             "steps": [
                 "Navigate to exit intent page",
                 "Move mouse within the viewport"
             ],
-            "expected_result": "Modal window does not appear."
+            "expected_result": "Modal window is not displayed."
         },
         {
-            "id": "NEG-027",
+            "id": "NEG-022",
+            "requirement_id": "FR-003",
+            "requirement_title": "File Download",
+            "scenario_type": "NEGATIVE",
+            "title": "Click Non-Existent File",
+            "steps": [
+                "Navigate to download page",
+                "Click a broken link"
+            ],
+            "expected_result": "Download does not initiate."
+        },
+        {
+            "id": "NEG-023",
             "requirement_id": "FR-030",
             "requirement_title": "Password Retrieval",
             "scenario_type": "NEGATIVE",
-            "title": "Submit Empty Email",
+            "title": "Submit Empty Form",
             "steps": [
                 "Navigate to forgot password page",
                 "Leave email field blank",
-                "Click retrieve button"
+                "Click Retrieve password"
             ],
             "expected_result": "System does not process retrieval."
         },
         {
-            "id": "NEG-028",
+            "id": "NEG-024",
             "requirement_id": "FR-031",
             "requirement_title": "Geolocation Access",
             "scenario_type": "NEGATIVE",
-            "title": "Deny Permission",
+            "title": "Deny Location Access",
             "steps": [
-                "Click 'Where am I?'",
-                "Deny browser location prompt"
+                "Navigate to geolocation page",
+                "Click Where am I button",
+                "Deny browser permission prompt"
             ],
             "expected_result": "Coordinates are not displayed."
         },
         {
-            "id": "NEG-029",
+            "id": "NEG-025",
             "requirement_id": "FR-002",
             "requirement_title": "File Upload",
             "scenario_type": "NEGATIVE",
@@ -1749,10 +1762,10 @@
                 "Navigate to /upload",
                 "Click submit without selecting a file"
             ],
-            "expected_result": "System handles submission attempt without crashing."
+            "expected_result": "System handles the empty submission without crashing."
         },
         {
-            "id": "NEG-030",
+            "id": "NEG-026",
             "requirement_id": "FR-032",
             "requirement_title": "JavaScript Dialog Handling",
             "scenario_type": "NEGATIVE",
@@ -1760,22 +1773,59 @@
             "steps": [
                 "Navigate to /javascript_alerts",
                 "Trigger confirm dialog",
-                "Click cancel"
+                "Click Cancel"
             ],
-            "expected_result": "Result output reflects cancellation without script errors."
+            "expected_result": "Result output renders correctly without script errors."
         },
         {
-            "id": "NEG-031",
+            "id": "NEG-027",
+            "requirement_id": "FR-027",
+            "requirement_title": "Horizontal Slider Interaction",
+            "scenario_type": "NEGATIVE",
+            "title": "Invalid Interaction Attempt",
+            "steps": [
+                "Navigate to /horizontal_slider",
+                "Attempt to drag slider outside of viewport"
+            ],
+            "expected_result": "Slider remains within valid bounds."
+        },
+        {
+            "id": "NEG-028",
+            "requirement_id": "FR-033",
+            "requirement_title": "Infinite Scroll Content Loading",
+            "scenario_type": "NEGATIVE",
+            "title": "Scroll Beyond Content Limit",
+            "steps": [
+                "Navigate to /infinite_scroll",
+                "Scroll past the final available content section"
+            ],
+            "expected_result": "Loading stops gracefully without errors."
+        },
+        {
+            "id": "NEG-029",
             "requirement_id": "FR-031",
             "requirement_title": "Geolocation Access",
             "scenario_type": "NEGATIVE",
             "title": "Deny Location Permission",
             "steps": [
                 "Navigate to /geolocation",
-                "Click the button to trigger location request",
-                "Select 'Deny' in the browser permission prompt"
+                "Click the button to get location",
+                "Deny location permission in browser"
             ],
-            "expected_result": "Page handles the denial gracefully without crashing."
+            "expected_result": "System handles denial gracefully without crashing."
+        },
+        {
+            "id": "NEG-030",
+            "requirement_id": "FR-034",
+            "requirement_title": "Window Management",
+            "scenario_type": "NEGATIVE",
+            "title": "Pop-up Blocker Enabled",
+            "steps": [
+                "Navigate to /windows",
+                "Enable browser pop-up blocker",
+                "Click the link to open a new window"
+            ],
+            "expected_result": "Base page remains functional without errors."
         }
     ],
     "boundary_scenarios": [
@@ -1790,83 +1840,93 @@
                 "Select a file at the maximum size limit",
                 "Click upload"
             ],
-            "expected_result": "File is uploaded successfully."
+            "expected_result": "System accepts and processes the file."
         },
         {
             "id": "BND-002",
-            "requirement_id": "FR-007",
-            "requirement_title": "Successful Login",
+            "requirement_id": "FR-006",
+            "requirement_title": "Checkbox State Toggle",
             "scenario_type": "BOUNDARY",
-            "title": "Login With Empty Credentials",
+            "title": "Toggle Multiple Checkboxes",
             "steps": [
-                "Navigate to /login",
-                "Leave username and password blank",
-                "Click Login"
+                "Navigate to /checkboxes",
+                "Toggle all available checkboxes sequentially"
             ],
-            "expected_result": "System displays error message regarding missing credentials."
+            "expected_result": "All checkboxes reflect the correct toggled state."
         },
         {
             "id": "BND-003",
             "requirement_id": "FR-010",
             "requirement_title": "Dropdown Selection",
             "scenario_type": "BOUNDARY",
-            "title": "Select Last Available Option",
+            "title": "Verify Default Prompt",
             "steps": [
-                "Navigate to /dropdown",
-                "Click dropdown",
-                "Select Option 2"
+                "Navigate to /dropdown"
             ],
-            "expected_result": "Dropdown displays Option 2."
+            "expected_result": "Dropdown displays 'Please select an option'."
         },
         {
             "id": "BND-004",
             "requirement_id": "FR-017",
             "requirement_title": "Load New Notification Message",
             "scenario_type": "BOUNDARY",
-            "title": "Rapid Consecutive Loads",
+            "title": "Rapidly Load New Messages",
             "steps": [
-                "Click load message link rapidly"
+                "Navigate to /notification_message_rendered",
+                "Click the load link repeatedly in rapid succession"
             ],
-            "expected_result": "System handles requests without crashing."
+            "expected_result": "The system processes requests without crashing."
         },
         {
             "id": "BND-005",
-            "requirement_id": "FR-026",
-            "requirement_title": "Numeric Input Handling",
+            "requirement_id": "FR-021",
+            "requirement_title": "Random Typo Generation",
             "scenario_type": "BOUNDARY",
-            "title": "Enter Very Large Number",
+            "title": "High Frequency Refresh",
             "steps": [
-                "Navigate to /inputs",
-                "Enter 99999999999999999999"
+                "Navigate to /typos",
+                "Refresh the page 20 times"
             ],
-            "expected_result": "System handles large numeric input."
+            "expected_result": "The page displays a mix of typo and non-typo states."
         },
         {
             "id": "BND-006",
-            "requirement_id": "FR-027",
-            "requirement_title": "Horizontal Slider Interaction",
+            "requirement_id": "FR-023",
+            "requirement_title": "Element Visibility Toggle",
             "scenario_type": "BOUNDARY",
-            "title": "Slider Minimum Value",
+            "title": "Rapid Refresh Cycle",
             "steps": [
-                "Navigate to slider page",
-                "Move slider to the far left"
+                "Navigate to /disappearing_elements",
+                "Refresh the page rapidly"
             ],
-            "expected_result": "Value indicator shows minimum value."
+            "expected_result": "Elements appear and disappear according to the design."
         },
         {
             "id": "BND-007",
             "requirement_id": "FR-027",
             "requirement_title": "Horizontal Slider Interaction",
             "scenario_type": "BOUNDARY",
-            "title": "Slider Maximum Value",
+            "title": "Slider Minimum Value",
             "steps": [
                 "Navigate to slider page",
-                "Move slider to the far right"
+                "Drag slider to the far left"
             ],
-            "expected_result": "Value indicator shows maximum value."
+            "expected_result": "Value indicator displays minimum value."
         },
         {
             "id": "BND-008",
+            "requirement_id": "FR-027",
+            "requirement_title": "Horizontal Slider Interaction",
+            "scenario_type": "BOUNDARY",
+            "title": "Slider Maximum Value",
+            "steps": [
+                "Navigate to slider page",
+                "Drag slider to the far right"
+            ],
+            "expected_result": "Value indicator displays maximum value."
+        },
+        {
+            "id": "BND-009",
             "requirement_id": "FR-008",
             "requirement_title": "User Authentication",
             "scenario_type": "BOUNDARY",
@@ -1876,44 +1936,19 @@
                 "Leave username and password blank",
                 "Submit form"
             ],
-            "expected_result": "System treats input as incorrect and displays error."
-        },
-        {
-            "id": "BND-009",
-            "requirement_id": "FR-002",
-            "requirement_title": "File Upload",
-            "scenario_type": "BOUNDARY",
-            "title": "Upload Large File",
-            "steps": [
-                "Navigate to /upload",
-                "Select a very large file",
-                "Submit file"
-            ],
-            "expected_result": "System processes or rejects file without crashing."
+            "expected_result": "System treats input as incorrect and displays error message."
         },
         {
             "id": "BND-010",
-            "requirement_id": "FR-032",
-            "requirement_title": "JavaScript Dialog Handling",
-            "scenario_type": "BOUNDARY",
-            "title": "Rapid Dialog Triggering",
-            "steps": [
-                "Navigate to /javascript_alerts",
-                "Click alert button multiple times rapidly"
-            ],
-            "expected_result": "Page remains functional and does not break."
-        },
-        {
-            "id": "BND-011",
             "requirement_id": "FR-027",
             "requirement_title": "Horizontal Slider Interaction",
             "scenario_type": "BOUNDARY",
-            "title": "Exceed Slider Extremes",
+            "title": "Move Slider Beyond Extremes",
             "steps": [
                 "Navigate to /horizontal_slider",
-                "Attempt to move the slider beyond the maximum defined value"
+                "Attempt to move slider beyond maximum limit"
             ],
-            "expected_result": "Slider value remains clamped at the maximum limit."
+            "expected_result": "Slider value clamps at the maximum value."
         }
     ]
 }
