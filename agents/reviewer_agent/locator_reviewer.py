@@ -14,6 +14,10 @@ from agents.reviewer_agent.review_file_provider import (
     ReviewFileProvider
 )
 
+from agents.generator_agent.framework_selector import (
+    FrameworkSelector
+)
+
 
 class LocatorReviewer:
 
@@ -73,17 +77,29 @@ class LocatorReviewer:
 
     @staticmethod
     def extract_page_elements(
-        java_content: str
+        content: str
     ):
 
-        pattern = (
-            r"private WebElement\s+(\w+);"
+        framework = (
+            FrameworkSelector.get_framework()
         )
+
+        if framework == "java-selenium":
+
+            pattern = (
+                r"private WebElement\s+(\w+);"
+            )
+
+        else:
+
+            pattern = (
+                r"self\.(\w+)\s*=\s*page\.locator"
+            )
 
         return set(
             re.findall(
                 pattern,
-                java_content
+                content
             )
         )
 
@@ -123,6 +139,10 @@ class LocatorReviewer:
 
         finding_counter = 1
 
+        framework = (
+            FrameworkSelector.get_framework()
+        )
+
         for java_file in java_files:
 
             with open(
@@ -146,6 +166,7 @@ class LocatorReviewer:
                     content
                 )
             )
+            
 
             # -------------------------
             # CHECK 1

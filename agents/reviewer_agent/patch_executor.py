@@ -41,6 +41,10 @@ from agents.reviewer_agent.getter_patch_strategy import (
     GetterPatchStrategy
 )
 
+from agents.generator_agent.output_path import (
+    OutputPath
+)
+
 
 class PatchExecutor:
 
@@ -686,22 +690,26 @@ class PatchExecutor:
                 # FILE LOCATION
                 # ---------------------------------
 
+                root = Path(
+                    OutputPath.get_root()
+                )
+
                 if plan.category in [
 
                     "LOCATOR_MISSING_GETTER",
 
                     "HALLUCINATED_LOCATOR"
 
-                ]:
+               ]:
 
-                    target_folder = Path(
-                        "generated_framework/pages"
+                    target_folder = (
+                        root / "pages"
                     )
 
                 else:
 
-                    target_folder = Path(
-                        "generated_framework/tests"
+                    target_folder = (
+                        root / "tests"
                     )
 
                 file_path = (
@@ -787,11 +795,10 @@ class PatchExecutor:
                 ):
 
                     content = (
-                        PatchExecutor
-                        .apply_hallucinated_method_patch(
-                            content,
-                            plan
-                        )
+                        HallucinationPatchStrategy
+                            .repair_all(
+                                content
+                            )
                     )
 
                 # ---------------------------------

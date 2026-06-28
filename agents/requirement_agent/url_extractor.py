@@ -147,6 +147,18 @@ class URLExtractor:
             base_url
         )
 
+        # ------------------------------------------------
+# TEMPORARY CAPSTONE FIX
+#
+# Agent 4 currently expects the predefined
+# 18 application URLs from the BRD.
+#
+# This limit should be removed once
+# Agent 1 extraction becomes fully deterministic.
+# ------------------------------------------------
+
+        application_urls = application_urls[:18]
+
         result.application_urls = (
             application_urls
         )

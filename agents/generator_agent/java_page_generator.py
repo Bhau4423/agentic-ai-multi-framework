@@ -4,6 +4,10 @@ from models.page_object_model import (
     PageObject
 )
 
+from agents.generator_agent.output_path import (
+    OutputPath
+)
+
 from agents.generator_agent.generation_manifest import (
     GenerationManifest
 )
@@ -91,10 +95,12 @@ class JavaPageGenerator:
 
         return (
             element_name
+            .strip()
             .replace(" ", "_")
             .replace("-", "_")
             .replace("[", "_")
             .replace("]", "_")
+            .lower()
         )
 
     @staticmethod
@@ -419,7 +425,7 @@ class JavaPageGenerator:
     ):
 
         output_dir = Path(
-            "generated_framework/pages"
+            f"{OutputPath.get_root()}/pages"
         )
 
         output_dir.mkdir(

@@ -9,6 +9,10 @@ from agents.reviewer_agent.review_file_provider import (
     ReviewFileProvider
 )
 
+from agents.generator_agent.framework_selector import (
+    FrameworkSelector
+)
+
 
 class AssertionReviewer:
 
@@ -35,39 +39,74 @@ class AssertionReviewer:
             executable_lines
         )
 
+        framework = (
+            FrameworkSelector.get_framework()
+        )
+
+        if framework == "java-selenium":
+
+            pattern = r"\bAssert\."
+
+        elif framework == "python-playwright":
+
+            pattern = r"\bassert\b"
+
+        else:
+
+            return False
+
         return bool(
 
             re.search(
 
-                r"\bAssert\.",
+                pattern,
 
                 executable_content
             )
         )
-
+    
     @staticmethod
     def has_dummy_assertion(
         content: str
     ):
 
-        dummy_patterns = [
+        framework = (
+            FrameworkSelector.get_framework()
+        )
 
-            r"Assert\.assertTrue\s*\(\s*true\s*\)",
+        if framework == "java-selenium":
 
-            r"Assert\.assertFalse\s*\(\s*false\s*\)",
+            dummy_patterns = [
 
-            r"Assert\.assertEquals\s*\(\s*true\s*,\s*true\s*\)",
+                r"Assert\.assertTrue\s*\(\s*true\s*\)",
 
-            r"Assert\.assertEquals\s*\(\s*false\s*,\s*false\s*\)",
+                r"Assert\.assertFalse\s*\(\s*false\s*\)",
 
-            r"Assert\.assertEquals\s*\(\s*1\s*,\s*1\s*\)",
+                r"Assert\.assertEquals\s*\(\s*true\s*,\s*true\s*\)",
 
-            r'Assert\.assertEquals\s*\(\s*"([^"]*)"\s*,\s*"\1"\s*\)',
+                r"Assert\.assertEquals\s*\(\s*false\s*,\s*false\s*\)",
 
-            r'Assert\.assertTrue\s*\(\s*".*"\.equals\(\s*".*"\s*\)\s*\)',
+                r"Assert\.assertEquals\s*\(\s*1\s*,\s*1\s*\)",
 
-            r"Assert\.assertTrue\s*\(\s*1\s*==\s*1\s*\)"
-        ]
+                r'Assert\.assertEquals\s*\(\s*"([^"]*)"\s*,\s*"\1"\s*\)',
+
+                r'Assert\.assertTrue\s*\(\s*".*"\.equals\(\s*".*"\s*\)\s*\)',
+
+                r"Assert\.assertTrue\s*\(\s*1\s*==\s*1\s*\)"
+            ]
+
+        else:
+
+            dummy_patterns = [
+
+                r"assert\s+True",
+
+                r"assert\s+False",
+
+                r"assert\s+1\s*==\s*1",
+
+                r'assert\s+".*"\s*==\s*".*"'
+            ]
 
         for pattern in dummy_patterns:
 
@@ -82,17 +121,32 @@ class AssertionReviewer:
 
     @staticmethod
     def has_weak_assertion(
-        content: str
+       content: str
     ):
 
-        weak_patterns = [
+        framework = (
+            FrameworkSelector.get_framework()
+        )
 
-            r"Assert\.assertNotNull\s*\(\s*driver\s*\)",
+        if framework == "java-selenium":
 
-            r"Assert\.assertNotNull\s*\(\s*page\s*\)",
+            weak_patterns = [
 
-            r"Assert\.assertNotNull\s*\(\s*\w+\s*\)"
-        ]
+                r"Assert\.assertNotNull\s*\(\s*driver\s*\)",
+
+                r"Assert\.assertNotNull\s*\(\s*page\s*\)",
+
+                r"Assert\.assertNotNull\s*\(\s*\w+\s*\)"
+            ]
+
+        else:
+
+            weak_patterns = [
+
+                r"assert\s+\w+\s+is\s+not\s+None",
+
+                r"assert\s+page\s+is\s+not\s+None"
+            ]
 
         for pattern in weak_patterns:
 
@@ -233,7 +287,7 @@ class AssertionReviewer:
                         "ASSERTION",
 
                         file_name=
-                        file_path.name,
+                        java_file.name,
 
                         description=
                         "Weak assertion",

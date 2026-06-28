@@ -1,5 +1,4 @@
 import re
-from pathlib import Path
 
 from models.review_finding_model import (
     ReviewFinding
@@ -9,31 +8,47 @@ from agents.reviewer_agent.review_file_provider import (
     ReviewFileProvider
 )
 
+from agents.generator_agent.framework_selector import (
+    FrameworkSelector
+)
+
 
 class HallucinationReviewer:
 
     @staticmethod
     def load_page_getters():
 
-        java_files = (
+        page_files = (
             ReviewFileProvider
             .get_generated_page_files()
         )
 
         getters = set()
 
-        if not java_files:
+        if not page_files:
 
             return getters
 
-        pattern = (
-            r"public WebElement get_(\w+)\("
+        framework = (
+            FrameworkSelector.get_framework()
         )
 
-        for java_file in java_files:
+        if framework == "java-selenium":
+
+            pattern = (
+                r"public\s+WebElement\s+get_(\w+)\("
+            )
+
+        else:
+
+            pattern = (
+                r"def\s+(?:enter|click|select|check|uncheck|is)_(\w+)\("
+            )
+
+        for page_file in page_files:
 
             with open(
-                java_file,
+                page_file,
                 "r",
                 encoding="utf-8"
             ) as file:
@@ -56,36 +71,49 @@ class HallucinationReviewer:
 
         findings = []
 
-        getters = (
+        available_getters = (
             HallucinationReviewer.load_page_getters()
         )
 
-        java_files = (
+        test_files = (
             ReviewFileProvider
-            .get_generated_page_files()
+            .get_generated_test_files()
         )
 
-        if not java_files:
+        if not test_files:
 
             return findings
 
-        finding_counter = 1
-
-        getter_pattern = (
-            r"page\.get_(\w+)\("
+        framework = (
+            FrameworkSelector.get_framework()
         )
 
-        for java_file in java_files:
+        if framework == "java-selenium":
+
+            getter_pattern = (
+                r"page\.get_(\w+)\("
+            )
+
+        else:
+
+            getter_pattern = (
+                r"\.(?:enter|click|select|check|uncheck|is)_(\w+)\("
+            )
+
+        finding_counter = 1
+
+        for test_file in test_files:
 
             with open(
-                java_file,
+                test_file,
                 "r",
                 encoding="utf-8"
             ) as file:
 
                 content = file.read()
 
-            referenced_getters = (
+            referenced_getters = set(
+
                 re.findall(
                     getter_pattern,
                     content
@@ -94,38 +122,43 @@ class HallucinationReviewer:
 
             for getter in referenced_getters:
 
-                if getter not in getters:
+                if getter in available_getters:
 
-                    findings.append(
+                    continue
 
-                        ReviewFinding(
+                findings.append(
 
-                            finding_id=
-                            f"HAL-{finding_counter:03}",
+                    ReviewFinding(
 
-                            severity=
-                            "HIGH",
+                        finding_id=
+                        f"HAL-{finding_counter:03}",
 
-                            category=
-                            "HALLUCINATED_METHOD",
+                        severity=
+                        "HIGH",
 
-                            file_name=
-                            java_file.name,
+                        category=
+                        "HALLUCINATED_METHOD",
 
-                            description=
-                            f"Getter not found in generated page objects: get_{getter}()",
+                        file_name=
+                        test_file.name,
 
-                            recommendation=
-                            "Validate page object mapping.",
+                        description=
+                        (
+                            f"Getter not found in generated page objects: "
+                            f"get_{getter}()"
+                        ),
 
-                            impacted_component=
-                            "Generated Test",
+                        recommendation=
+                        "Replace with a valid generated getter.",
 
-                            auto_fixable=
-                            True
-                        )
+                        impacted_component=
+                        "Generated Test",
+
+                        auto_fixable=
+                        True
                     )
+                )
 
-                    finding_counter += 1
+                finding_counter += 1
 
         return findings

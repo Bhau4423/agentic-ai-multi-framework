@@ -4,6 +4,10 @@ from agents.generator_agent.generation_manifest import (
     GenerationManifest
 )
 
+from agents.generator_agent.output_path import (
+    OutputPath
+)
+
 
 class ReviewFileProvider:
 
@@ -16,15 +20,20 @@ class ReviewFileProvider:
 
         files = []
 
+        test_folder = (
+            Path(
+                OutputPath.get_root()
+            )
+            / "tests"
+        )
+
         for file_name in manifest.get(
             "generated_tests",
             []
         ):
 
             file_path = (
-                Path(
-                    "generated_framework/tests"
-                )
+                test_folder
                 / file_name
             )
 
@@ -45,15 +54,20 @@ class ReviewFileProvider:
 
         files = []
 
+        page_folder = (
+            Path(
+                OutputPath.get_root()
+            )
+            / "pages"
+        )
+
         for file_name in manifest.get(
             "generated_pages",
             []
         ):
 
             file_path = (
-                Path(
-                    "generated_framework/pages"
-                )
+                page_folder
                 / file_name
             )
 

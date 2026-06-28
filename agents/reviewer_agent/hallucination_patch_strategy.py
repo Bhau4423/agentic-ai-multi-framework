@@ -6,6 +6,10 @@ from agents.reviewer_agent.review_file_provider import (
     ReviewFileProvider
 )
 
+from agents.generator_agent.framework_selector import (
+    FrameworkSelector
+)
+
 
 class HallucinationPatchStrategy:
 
@@ -23,9 +27,21 @@ class HallucinationPatchStrategy:
 
             return getters
 
-        pattern = (
-            r"public WebElement get_(\w+)\("
+        framework = (
+            FrameworkSelector.get_framework()
         )
+
+        if framework == "java-selenium":
+
+            pattern = (
+                r"public WebElement get_(\w+)\("
+            )
+
+        else:
+
+            pattern = (
+                r"def\s+(?:enter|click|select|check|uncheck|is)_(\w+)\("
+            )
 
         for java_file in java_files:
 
@@ -92,3 +108,54 @@ class HallucinationPatchStrategy:
             return matches[0]
 
         return None
+
+    @staticmethod
+    def repair_all(
+        content: str
+    ):
+
+        getters = (
+            HallucinationPatchStrategy
+            .load_all_getters()
+        )
+
+        if not getters:
+
+            return content
+
+        getter_pattern = (
+            r"get_(\w+)\("
+        )
+
+        referenced_getters = set(
+
+            re.findall(
+                getter_pattern,
+                content
+            )
+        )
+
+        for getter in referenced_getters:
+
+            if getter in getters:
+
+                continue
+
+            replacement = (
+                HallucinationPatchStrategy
+                .find_replacement(
+                    getter
+                )
+            )
+
+            if not replacement:
+
+                continue
+
+            content = re.sub(
+                rf"get_{re.escape(getter)}\(",
+                f"get_{replacement}(",
+                content
+            )
+
+        return content

@@ -1,5 +1,9 @@
 from pathlib import Path
 
+from agents.generator_agent.output_path import (
+    OutputPath
+)
+
 
 class BaseTestGenerator:
 
@@ -95,7 +99,7 @@ class BaseTestGenerator:
         )
 
         lines.append(
-            '                "generated_framework/config/config.properties"'
+            f'                "{OutputPath.get_root()}/config/config.properties"'
         )
 
         lines.append(
@@ -242,7 +246,7 @@ class BaseTestGenerator:
     def save():
 
         output_dir = Path(
-            "generated_framework/base"
+            f"{OutputPath.get_root()}/base"
         )
 
         output_dir.mkdir(

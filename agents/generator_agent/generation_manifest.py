@@ -3,6 +3,10 @@ import json
 from pathlib import Path
 from datetime import datetime
 
+from agents.generator_agent.output_path import (
+    OutputPath
+)
+
 
 class GenerationManifest:
 
@@ -73,7 +77,7 @@ class GenerationManifest:
     def save():
 
         output_file = Path(
-            "generated_framework/generation_manifest.json"
+            f"{OutputPath.get_root()}/generation_manifest.json"
         )
 
         output_file.parent.mkdir(
@@ -106,7 +110,7 @@ class GenerationManifest:
     def load():
 
         manifest_file = Path(
-            "generated_framework/generation_manifest.json"
+            f"{OutputPath.get_root()}/generation_manifest.json"
         )
 
         if not manifest_file.exists():

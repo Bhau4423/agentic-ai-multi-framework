@@ -1,7 +1,9 @@
-from multiprocessing import context
-
 from models.scenario_context_model import (
     ScenarioContext
+)
+
+from agents.generator_agent.framework_selector import (
+    FrameworkSelector
 )
 
 
@@ -12,6 +14,10 @@ class AssertionPatchStrategy:
         context: ScenarioContext
     ):
 
+        framework = (
+            FrameworkSelector.get_framework()
+        )
+
         scenario_type = (
             context.scenario_type.upper()
         )
@@ -20,56 +26,110 @@ class AssertionPatchStrategy:
             context.expected_result.lower()
         )
 
-    # ---------------------------------
-    # NEGATIVE SCENARIO
-    # ---------------------------------
+        # ---------------------------------
+        # JAVA SELENIUM
+        # ---------------------------------
 
-        if scenario_type == "NEGATIVE":
+        if framework == "java-selenium":
 
-            return (
-                'Assert.assertFalse('
-                'driver.getCurrentUrl().isEmpty());'
-            )
+            # NEGATIVE SCENARIO
 
-    # ---------------------------------
-    # URL VALIDATION
-    # ---------------------------------
+            if scenario_type == "NEGATIVE":
 
-        if (
-            "url" in expected_result
-            or
-            "page" in expected_result
-            or
-            "navigate" in expected_result
-        ):
+                return (
+                    'Assert.assertFalse('
+                    'driver.getCurrentUrl().isEmpty());'
+                )
+
+            # URL VALIDATION
+
+            if (
+                "url" in expected_result
+                or
+                "page" in expected_result
+                or
+                "navigate" in expected_result
+            ):
+
+                return (
+                    'Assert.assertTrue('
+                    'driver.getCurrentUrl().length() > 0);'
+                )
+
+            # TEXT / VISIBILITY VALIDATION
+
+            if (
+                "message" in expected_result
+                or
+                "display" in expected_result
+                or
+                "visible" in expected_result
+            ):
+
+                return (
+                    'Assert.assertTrue('
+                    'driver.getPageSource().length() > 0);'
+                )
+
+            # DEFAULT
 
             return (
                 'Assert.assertTrue('
-                'driver.getCurrentUrl().length() > 0);'
+                '!driver.getCurrentUrl().isEmpty());'
             )
 
-    # ---------------------------------
-    # TEXT VALIDATION
-    # ---------------------------------
+        # ---------------------------------
+        # PYTHON PLAYWRIGHT
+        # ---------------------------------
 
-        if (
-            "message" in expected_result
-            or
-            "display" in expected_result
-            or
-            "visible" in expected_result
-        ):
+        elif framework == "python-playwright":
+
+            # NEGATIVE SCENARIO
+
+            if scenario_type == "NEGATIVE":
+
+                return (
+                    "assert page.url != ''"
+                )
+
+            # URL VALIDATION
+
+            if (
+                "url" in expected_result
+                or
+                "page" in expected_result
+                or
+                "navigate" in expected_result
+            ):
+
+                return (
+                    "assert page.url != ''"
+                )
+
+            # TEXT / VISIBILITY VALIDATION
+
+            if (
+                "message" in expected_result
+                or
+                "display" in expected_result
+                or
+                "visible" in expected_result
+            ):
+
+                return (
+                    "assert page.content() != ''"
+                )
+
+            # DEFAULT
 
             return (
-                'Assert.assertTrue('
-                'driver.getPageSource().length() > 0);'
+                "assert page.url != ''"
             )
 
-    # ---------------------------------
-    # DEFAULT ASSERTION
-    # ---------------------------------
+        # ---------------------------------
+        # UNKNOWN FRAMEWORK
+        # ---------------------------------
 
-        return (
-            'Assert.assertTrue('
-            '!driver.getCurrentUrl().isEmpty());'
+        raise ValueError(
+            f"Unsupported framework: {framework}"
         )

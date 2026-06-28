@@ -122,7 +122,7 @@
     },
     {
         "scenario_id": "POS-004",
-        "scenario_title": "Upload File with Standard Size",
+        "scenario_title": "Verify Uploaded File Name",
         "scenario_type": "POSITIVE",
         "page_name": "upload",
         "page_url": "https://the-internet.herokuapp.com/upload",
@@ -165,11 +165,11 @@
     },
     {
         "scenario_id": "POS-006",
-        "scenario_title": "Download Multiple Files",
+        "scenario_title": "Verify File Integrity",
         "scenario_type": "POSITIVE",
         "page_name": "download",
         "page_url": "https://the-internet.herokuapp.com/download",
-        "confidence_score": 0.54,
+        "confidence_score": 0.6,
         "mapping_quality": "MEDIUM",
         "matched_elements": []
     },
@@ -229,6 +229,26 @@
     },
     {
         "scenario_id": "POS-009",
+        "scenario_title": "Verify Footer Presence",
+        "scenario_type": "POSITIVE",
+        "page_name": "infinite_scroll",
+        "page_url": "https://the-internet.herokuapp.com/infinite_scroll",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "POS-010",
+        "scenario_title": "Verify Footer Consistency",
+        "scenario_type": "POSITIVE",
+        "page_name": "infinite_scroll",
+        "page_url": "https://the-internet.herokuapp.com/infinite_scroll",
+        "confidence_score": 0.06,
+        "mapping_quality": "LOW",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "POS-011",
         "scenario_title": "Check Unchecked Box",
         "scenario_type": "POSITIVE",
         "page_name": "checkboxes",
@@ -261,7 +281,7 @@
         ]
     },
     {
-        "scenario_id": "POS-010",
+        "scenario_id": "POS-012",
         "scenario_title": "Uncheck Checked Box",
         "scenario_type": "POSITIVE",
         "page_name": "checkboxes",
@@ -294,7 +314,7 @@
         ]
     },
     {
-        "scenario_id": "POS-011",
+        "scenario_id": "POS-013",
         "scenario_title": "Login With Valid Credentials",
         "scenario_type": "POSITIVE",
         "page_name": "login",
@@ -338,8 +358,8 @@
         ]
     },
     {
-        "scenario_id": "POS-012",
-        "scenario_title": "Verify Footer Presence",
+        "scenario_id": "POS-014",
+        "scenario_title": "Verify Login Page Elements",
         "scenario_type": "POSITIVE",
         "page_name": "login",
         "page_url": "https://the-internet.herokuapp.com/login",
@@ -382,7 +402,7 @@
         ]
     },
     {
-        "scenario_id": "POS-013",
+        "scenario_id": "POS-015",
         "scenario_title": "Select Option 1",
         "scenario_type": "POSITIVE",
         "page_name": "dropdown",
@@ -404,51 +424,7 @@
         ]
     },
     {
-        "scenario_id": "POS-014",
-        "scenario_title": "Upload File via Input",
-        "scenario_type": "POSITIVE",
-        "page_name": "upload",
-        "page_url": "https://the-internet.herokuapp.com/upload",
-        "confidence_score": 1.0,
-        "mapping_quality": "HIGH",
-        "matched_elements": [
-            {
-                "element_name": "file",
-                "element_type": "input",
-                "locator": {
-                    "id": "file-upload",
-                    "name": "file",
-                    "xpath": "//*[@id='file-upload']",
-                    "css_selector": "#file-upload"
-                },
-                "confidence_score": 50.0
-            },
-            {
-                "element_name": "file-submit",
-                "element_type": "input",
-                "locator": {
-                    "id": "file-submit",
-                    "name": null,
-                    "xpath": "//*[@id='file-submit']",
-                    "css_selector": "#file-submit"
-                },
-                "confidence_score": 50.0
-            },
-            {
-                "element_name": "input_2",
-                "element_type": "input",
-                "locator": {
-                    "id": null,
-                    "name": null,
-                    "xpath": "//input[@type='file']",
-                    "css_selector": "input[type='file']"
-                },
-                "confidence_score": 50.0
-            }
-        ]
-    },
-    {
-        "scenario_id": "POS-015",
+        "scenario_id": "POS-016",
         "scenario_title": "Trigger Alert Successfully",
         "scenario_type": "POSITIVE",
         "page_name": "javascript_alerts",
@@ -476,7 +452,7 @@
                     "xpath": "//button[normalize-space()='Click for JS Confirm']",
                     "css_selector": "button"
                 },
-                "confidence_score": 50.0
+                "confidence_score": 100.0
             },
             {
                 "element_name": "Click for JS Prompt",
@@ -487,12 +463,12 @@
                     "xpath": "//button[normalize-space()='Click for JS Prompt']",
                     "css_selector": "button"
                 },
-                "confidence_score": 50.0
+                "confidence_score": 100.0
             }
         ]
     },
     {
-        "scenario_id": "POS-016",
+        "scenario_id": "POS-017",
         "scenario_title": "Dismiss Alert Successfully",
         "scenario_type": "POSITIVE",
         "page_name": "javascript_alerts",
@@ -536,7 +512,7 @@
         ]
     },
     {
-        "scenario_id": "POS-017",
+        "scenario_id": "POS-018",
         "scenario_title": "Trigger Confirm Dialog",
         "scenario_type": "POSITIVE",
         "page_name": "javascript_alerts",
@@ -553,7 +529,7 @@
                     "xpath": "//button[normalize-space()='Click for JS Alert']",
                     "css_selector": "button"
                 },
-                "confidence_score": 50.0
+                "confidence_score": 100.0
             },
             {
                 "element_name": "Click for JS Confirm",
@@ -565,50 +541,6 @@
                     "css_selector": "button"
                 },
                 "confidence_score": 100.0
-            },
-            {
-                "element_name": "Click for JS Prompt",
-                "element_type": "button",
-                "locator": {
-                    "id": null,
-                    "name": null,
-                    "xpath": "//button[normalize-space()='Click for JS Prompt']",
-                    "css_selector": "button"
-                },
-                "confidence_score": 50.0
-            }
-        ]
-    },
-    {
-        "scenario_id": "POS-018",
-        "scenario_title": "Trigger Prompt Dialog",
-        "scenario_type": "POSITIVE",
-        "page_name": "javascript_alerts",
-        "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
-        "confidence_score": 1.0,
-        "mapping_quality": "HIGH",
-        "matched_elements": [
-            {
-                "element_name": "Click for JS Alert",
-                "element_type": "button",
-                "locator": {
-                    "id": null,
-                    "name": null,
-                    "xpath": "//button[normalize-space()='Click for JS Alert']",
-                    "css_selector": "button"
-                },
-                "confidence_score": 50.0
-            },
-            {
-                "element_name": "Click for JS Confirm",
-                "element_type": "button",
-                "locator": {
-                    "id": null,
-                    "name": null,
-                    "xpath": "//button[normalize-space()='Click for JS Confirm']",
-                    "css_selector": "button"
-                },
-                "confidence_score": 50.0
             },
             {
                 "element_name": "Click for JS Prompt",
@@ -625,101 +557,11 @@
     },
     {
         "scenario_id": "POS-019",
-        "scenario_title": "Verify Drag and Drop Region",
-        "scenario_type": "POSITIVE",
-        "page_name": "drag_and_drop",
-        "page_url": "https://the-internet.herokuapp.com/drag_and_drop",
-        "confidence_score": 0.6,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "POS-020",
-        "scenario_title": "Verify Drag and Drop Content",
-        "scenario_type": "POSITIVE",
-        "page_name": "drag_and_drop",
-        "page_url": "https://the-internet.herokuapp.com/drag_and_drop",
-        "confidence_score": 0.6,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "POS-021",
-        "scenario_title": "Verify Table Columns",
-        "scenario_type": "POSITIVE",
-        "page_name": "tables",
-        "page_url": "https://the-internet.herokuapp.com/tables",
-        "confidence_score": 0.54,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "POS-022",
-        "scenario_title": "Verify Table Data",
-        "scenario_type": "POSITIVE",
-        "page_name": "tables",
-        "page_url": "https://the-internet.herokuapp.com/tables",
-        "confidence_score": 0.54,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "POS-023",
-        "scenario_title": "Verify Edit Action Presence",
-        "scenario_type": "POSITIVE",
-        "page_name": "tables",
-        "page_url": "https://the-internet.herokuapp.com/tables",
-        "confidence_score": 0.6,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "POS-024",
-        "scenario_title": "Verify Delete Action Presence",
-        "scenario_type": "POSITIVE",
-        "page_name": "tables",
-        "page_url": "https://the-internet.herokuapp.com/tables",
-        "confidence_score": 0.6,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "POS-025",
-        "scenario_title": "Verify Initial Notification",
-        "scenario_type": "POSITIVE",
-        "page_name": "notification_message_rendered",
-        "page_url": "https://the-internet.herokuapp.com/notification_message_rendered",
-        "confidence_score": 0.6,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "POS-026",
-        "scenario_title": "Verify Heading Display",
-        "scenario_type": "POSITIVE",
-        "page_name": "notification_message_rendered",
-        "page_url": "https://the-internet.herokuapp.com/notification_message_rendered",
-        "confidence_score": 0.6,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "POS-027",
-        "scenario_title": "Load New Message",
-        "scenario_type": "POSITIVE",
-        "page_name": "notification_message_rendered",
-        "page_url": "https://the-internet.herokuapp.com/notification_message_rendered",
-        "confidence_score": 0.6,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "POS-028",
-        "scenario_title": "Verify Multiple Loads",
+        "scenario_title": "Trigger Prompt Dialog",
         "scenario_type": "POSITIVE",
         "page_name": "javascript_alerts",
         "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
-        "confidence_score": 0.85,
+        "confidence_score": 1.0,
         "mapping_quality": "HIGH",
         "matched_elements": [
             {
@@ -731,7 +573,7 @@
                     "xpath": "//button[normalize-space()='Click for JS Alert']",
                     "css_selector": "button"
                 },
-                "confidence_score": 50.0
+                "confidence_score": 100.0
             },
             {
                 "element_name": "Click for JS Confirm",
@@ -742,7 +584,7 @@
                     "xpath": "//button[normalize-space()='Click for JS Confirm']",
                     "css_selector": "button"
                 },
-                "confidence_score": 50.0
+                "confidence_score": 100.0
             },
             {
                 "element_name": "Click for JS Prompt",
@@ -753,23 +595,113 @@
                     "xpath": "//button[normalize-space()='Click for JS Prompt']",
                     "css_selector": "button"
                 },
-                "confidence_score": 50.0
+                "confidence_score": 100.0
             }
         ]
     },
     {
-        "scenario_id": "POS-029",
-        "scenario_title": "Verify Ad on Load",
+        "scenario_id": "POS-020",
+        "scenario_title": "Verify Drag and Drop Region",
         "scenario_type": "POSITIVE",
-        "page_name": "entry_ad",
-        "page_url": "https://the-internet.herokuapp.com/entry_ad",
+        "page_name": "drag_and_drop",
+        "page_url": "https://the-internet.herokuapp.com/drag_and_drop",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "POS-021",
+        "scenario_title": "Verify Page Content",
+        "scenario_type": "POSITIVE",
+        "page_name": "drag_and_drop",
+        "page_url": "https://the-internet.herokuapp.com/drag_and_drop",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "POS-022",
+        "scenario_title": "Verify Table Headers",
+        "scenario_type": "POSITIVE",
+        "page_name": "tables",
+        "page_url": "https://the-internet.herokuapp.com/tables",
         "confidence_score": 0.54,
         "mapping_quality": "MEDIUM",
         "matched_elements": []
     },
     {
+        "scenario_id": "POS-023",
+        "scenario_title": "Verify Table Data",
+        "scenario_type": "POSITIVE",
+        "page_name": "tables",
+        "page_url": "https://the-internet.herokuapp.com/tables",
+        "confidence_score": 0.54,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "POS-024",
+        "scenario_title": "Verify Edit Action Presence",
+        "scenario_type": "POSITIVE",
+        "page_name": "tables",
+        "page_url": "https://the-internet.herokuapp.com/tables",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "POS-025",
+        "scenario_title": "Verify Delete Action Presence",
+        "scenario_type": "POSITIVE",
+        "page_name": "tables",
+        "page_url": "https://the-internet.herokuapp.com/tables",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "POS-026",
+        "scenario_title": "Verify Initial Notification",
+        "scenario_type": "POSITIVE",
+        "page_name": "notification_message_rendered",
+        "page_url": "https://the-internet.herokuapp.com/notification_message_rendered",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "POS-027",
+        "scenario_title": "Verify Heading Presence",
+        "scenario_type": "POSITIVE",
+        "page_name": "notification_message_rendered",
+        "page_url": "https://the-internet.herokuapp.com/notification_message_rendered",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "POS-028",
+        "scenario_title": "Load New Message Successfully",
+        "scenario_type": "POSITIVE",
+        "page_name": "notification_message_rendered",
+        "page_url": "https://the-internet.herokuapp.com/notification_message_rendered",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "POS-029",
+        "scenario_title": "Verify Multiple Message Loads",
+        "scenario_type": "POSITIVE",
+        "page_name": "notification_message_rendered",
+        "page_url": "https://the-internet.herokuapp.com/notification_message_rendered",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
         "scenario_id": "POS-030",
-        "scenario_title": "Verify Ad Visibility",
+        "scenario_title": "Verify Ad on Initial Load",
         "scenario_type": "POSITIVE",
         "page_name": "entry_ad",
         "page_url": "https://the-internet.herokuapp.com/entry_ad",
@@ -779,7 +711,7 @@
     },
     {
         "scenario_id": "POS-031",
-        "scenario_title": "Close Ad",
+        "scenario_title": "Verify Ad Visibility",
         "scenario_type": "POSITIVE",
         "page_name": "entry_ad",
         "page_url": "https://the-internet.herokuapp.com/entry_ad",
@@ -789,16 +721,26 @@
     },
     {
         "scenario_id": "POS-032",
-        "scenario_title": "Verify Ad Suppression",
+        "scenario_title": "Close Ad Successfully",
         "scenario_type": "POSITIVE",
-        "page_name": "infinite_scroll",
-        "page_url": "https://the-internet.herokuapp.com/infinite_scroll",
-        "confidence_score": 0.3,
-        "mapping_quality": "LOW",
+        "page_name": "entry_ad",
+        "page_url": "https://the-internet.herokuapp.com/entry_ad",
+        "confidence_score": 0.54,
+        "mapping_quality": "MEDIUM",
         "matched_elements": []
     },
     {
         "scenario_id": "POS-033",
+        "scenario_title": "Verify Ad Suppression",
+        "scenario_type": "POSITIVE",
+        "page_name": "infinite_scroll",
+        "page_url": "https://the-internet.herokuapp.com/infinite_scroll",
+        "confidence_score": 0.06,
+        "mapping_quality": "LOW",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "POS-034",
         "scenario_title": "Re-enable Ad Successfully",
         "scenario_type": "POSITIVE",
         "page_name": "entry_ad",
@@ -808,8 +750,8 @@
         "matched_elements": []
     },
     {
-        "scenario_id": "POS-034",
-        "scenario_title": "Verify Ad Persistence",
+        "scenario_id": "POS-035",
+        "scenario_title": "Verify Ad Remains Closed",
         "scenario_type": "POSITIVE",
         "page_name": "entry_ad",
         "page_url": "https://the-internet.herokuapp.com/entry_ad",
@@ -818,7 +760,7 @@
         "matched_elements": []
     },
     {
-        "scenario_id": "POS-035",
+        "scenario_id": "POS-036",
         "scenario_title": "Add Single Element",
         "scenario_type": "POSITIVE",
         "page_name": "add_remove_elements",
@@ -840,7 +782,7 @@
         ]
     },
     {
-        "scenario_id": "POS-036",
+        "scenario_id": "POS-037",
         "scenario_title": "Add Multiple Elements",
         "scenario_type": "POSITIVE",
         "page_name": "add_remove_elements",
@@ -862,7 +804,7 @@
         ]
     },
     {
-        "scenario_id": "POS-037",
+        "scenario_id": "POS-038",
         "scenario_title": "Remove Existing Element",
         "scenario_type": "POSITIVE",
         "page_name": "add_remove_elements",
@@ -884,7 +826,7 @@
         ]
     },
     {
-        "scenario_id": "POS-038",
+        "scenario_id": "POS-039",
         "scenario_title": "Remove Multiple Elements",
         "scenario_type": "POSITIVE",
         "page_name": "add_remove_elements",
@@ -906,27 +848,27 @@
         ]
     },
     {
-        "scenario_id": "POS-039",
+        "scenario_id": "POS-040",
         "scenario_title": "Reveal Details on Hover",
         "scenario_type": "POSITIVE",
         "page_name": "hovers",
         "page_url": "https://the-internet.herokuapp.com/hovers",
-        "confidence_score": 0.54,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "POS-040",
-        "scenario_title": "Hide Details on Mouse Out",
-        "scenario_type": "POSITIVE",
-        "page_name": "hovers",
-        "page_url": "https://the-internet.herokuapp.com/hovers",
-        "confidence_score": 0.54,
+        "confidence_score": 0.6,
         "mapping_quality": "MEDIUM",
         "matched_elements": []
     },
     {
         "scenario_id": "POS-041",
+        "scenario_title": "Hide Details on Mouse Out",
+        "scenario_type": "POSITIVE",
+        "page_name": "hovers",
+        "page_url": "https://the-internet.herokuapp.com/hovers",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "POS-042",
         "scenario_title": "Refresh Content",
         "scenario_type": "POSITIVE",
         "page_name": "dynamic_content",
@@ -936,8 +878,8 @@
         "matched_elements": []
     },
     {
-        "scenario_id": "POS-042",
-        "scenario_title": "Enable Static Content",
+        "scenario_id": "POS-043",
+        "scenario_title": "Load Static Content",
         "scenario_type": "POSITIVE",
         "page_name": "dynamic_content",
         "page_url": "https://the-internet.herokuapp.com/dynamic_content",
@@ -946,27 +888,27 @@
         "matched_elements": []
     },
     {
-        "scenario_id": "POS-043",
+        "scenario_id": "POS-044",
         "scenario_title": "Enter Valid Number",
         "scenario_type": "POSITIVE",
         "page_name": "inputs",
         "page_url": "https://the-internet.herokuapp.com/inputs",
-        "confidence_score": 0.54,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "POS-044",
-        "scenario_title": "Increment Value",
-        "scenario_type": "POSITIVE",
-        "page_name": "inputs",
-        "page_url": "https://the-internet.herokuapp.com/inputs",
-        "confidence_score": 0.54,
+        "confidence_score": 0.6,
         "mapping_quality": "MEDIUM",
         "matched_elements": []
     },
     {
         "scenario_id": "POS-045",
+        "scenario_title": "Use Increment Control",
+        "scenario_type": "POSITIVE",
+        "page_name": "inputs",
+        "page_url": "https://the-internet.herokuapp.com/inputs",
+        "confidence_score": 0.54,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "POS-046",
         "scenario_title": "Update Slider Value via Mouse",
         "scenario_type": "POSITIVE",
         "page_name": "drag_and_drop",
@@ -976,17 +918,17 @@
         "matched_elements": []
     },
     {
-        "scenario_id": "POS-046",
+        "scenario_id": "POS-047",
         "scenario_title": "Update Slider Value via Keyboard",
         "scenario_type": "POSITIVE",
         "page_name": "drag_and_drop",
         "page_url": "https://the-internet.herokuapp.com/drag_and_drop",
-        "confidence_score": 0.54,
+        "confidence_score": 0.6,
         "mapping_quality": "MEDIUM",
         "matched_elements": []
     },
     {
-        "scenario_id": "POS-047",
+        "scenario_id": "POS-048",
         "scenario_title": "Trigger Custom Menu",
         "scenario_type": "POSITIVE",
         "page_name": "javascript_alerts",
@@ -1030,7 +972,7 @@
         ]
     },
     {
-        "scenario_id": "POS-048",
+        "scenario_id": "POS-049",
         "scenario_title": "Select Menu Item",
         "scenario_type": "POSITIVE",
         "page_name": "javascript_alerts",
@@ -1074,7 +1016,7 @@
         ]
     },
     {
-        "scenario_id": "POS-049",
+        "scenario_id": "POS-050",
         "scenario_title": "Download File",
         "scenario_type": "POSITIVE",
         "page_name": "download",
@@ -1084,7 +1026,7 @@
         "matched_elements": []
     },
     {
-        "scenario_id": "POS-050",
+        "scenario_id": "POS-051",
         "scenario_title": "Verify File List",
         "scenario_type": "POSITIVE",
         "page_name": "download",
@@ -1094,46 +1036,67 @@
         "matched_elements": []
     },
     {
-        "scenario_id": "POS-051",
-        "scenario_title": "Successful File Upload",
+        "scenario_id": "POS-052",
+        "scenario_title": "Retrieve Location",
         "scenario_type": "POSITIVE",
-        "page_name": "upload",
-        "page_url": "https://the-internet.herokuapp.com/upload",
-        "confidence_score": 0.87,
+        "page_name": "geolocation",
+        "page_url": "https://the-internet.herokuapp.com/geolocation",
+        "confidence_score": 0.54,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "POS-053",
+        "scenario_title": "Grant Permission",
+        "scenario_type": "POSITIVE",
+        "page_name": "javascript_alerts",
+        "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
+        "confidence_score": 1.0,
         "mapping_quality": "HIGH",
         "matched_elements": [
             {
-                "element_name": "file",
-                "element_type": "input",
+                "element_name": "Click for JS Alert",
+                "element_type": "button",
                 "locator": {
-                    "id": "file-upload",
-                    "name": "file",
-                    "xpath": "//*[@id='file-upload']",
-                    "css_selector": "#file-upload"
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Alert']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 100.0
+            },
+            {
+                "element_name": "Click for JS Confirm",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Confirm']",
+                    "css_selector": "button"
                 },
                 "confidence_score": 50.0
             },
             {
-                "element_name": "file-submit",
-                "element_type": "input",
+                "element_name": "Click for JS Prompt",
+                "element_type": "button",
                 "locator": {
-                    "id": "file-submit",
+                    "id": null,
                     "name": null,
-                    "xpath": "//*[@id='file-submit']",
-                    "css_selector": "#file-submit"
+                    "xpath": "//button[normalize-space()='Click for JS Prompt']",
+                    "css_selector": "button"
                 },
                 "confidence_score": 100.0
             }
         ]
     },
     {
-        "scenario_id": "POS-052",
+        "scenario_id": "POS-054",
         "scenario_title": "Handle Alert Dialog",
         "scenario_type": "POSITIVE",
         "page_name": "javascript_alerts",
         "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
-        "confidence_score": 0.73,
-        "mapping_quality": "MEDIUM",
+        "confidence_score": 1.0,
+        "mapping_quality": "HIGH",
         "matched_elements": [
             {
                 "element_name": "Click for JS Alert",
@@ -1145,11 +1108,33 @@
                     "css_selector": "button"
                 },
                 "confidence_score": 50.0
+            },
+            {
+                "element_name": "Click for JS Confirm",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Confirm']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            },
+            {
+                "element_name": "Click for JS Prompt",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Prompt']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
             }
         ]
     },
     {
-        "scenario_id": "POS-053",
+        "scenario_id": "POS-055",
         "scenario_title": "Adjust Slider via Mouse",
         "scenario_type": "POSITIVE",
         "page_name": "drag_and_drop",
@@ -1159,7 +1144,7 @@
         "matched_elements": []
     },
     {
-        "scenario_id": "POS-054",
+        "scenario_id": "POS-056",
         "scenario_title": "Load Additional Content",
         "scenario_type": "POSITIVE",
         "page_name": "infinite_scroll",
@@ -1247,16 +1232,69 @@
     },
     {
         "scenario_id": "NEG-003",
-        "scenario_title": "Download Non-existent File",
+        "scenario_title": "Download Non-Existent File",
         "scenario_type": "NEGATIVE",
         "page_name": "download",
         "page_url": "https://the-internet.herokuapp.com/download",
-        "confidence_score": 0.6,
+        "confidence_score": 0.54,
         "mapping_quality": "MEDIUM",
         "matched_elements": []
     },
     {
         "scenario_id": "NEG-004",
+        "scenario_title": "Access Non-Existent Path",
+        "scenario_type": "NEGATIVE",
+        "page_name": "add_remove_elements",
+        "page_url": "https://the-internet.herokuapp.com/add_remove_elements/",
+        "confidence_score": 0.24,
+        "mapping_quality": "LOW",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "NEG-005",
+        "scenario_title": "Verify Footer Absence on Invalid Page",
+        "scenario_type": "NEGATIVE",
+        "page_name": "infinite_scroll",
+        "page_url": "https://the-internet.herokuapp.com/infinite_scroll",
+        "confidence_score": 0.3,
+        "mapping_quality": "LOW",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "NEG-006",
+        "scenario_title": "Interact with Disabled Checkbox",
+        "scenario_type": "NEGATIVE",
+        "page_name": "checkboxes",
+        "page_url": "https://the-internet.herokuapp.com/checkboxes",
+        "confidence_score": 0.87,
+        "mapping_quality": "HIGH",
+        "matched_elements": [
+            {
+                "element_name": "checkbox_0",
+                "element_type": "checkbox",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//input[@type='checkbox']",
+                    "css_selector": "input[type='checkbox']"
+                },
+                "confidence_score": 50.0
+            },
+            {
+                "element_name": "checkbox_1",
+                "element_type": "checkbox",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//input[@type='checkbox']",
+                    "css_selector": "input[type='checkbox']"
+                },
+                "confidence_score": 50.0
+            }
+        ]
+    },
+    {
+        "scenario_id": "NEG-007",
         "scenario_title": "Login With Incorrect Credentials",
         "scenario_type": "NEGATIVE",
         "page_name": "login",
@@ -1300,7 +1338,7 @@
         ]
     },
     {
-        "scenario_id": "NEG-005",
+        "scenario_id": "NEG-008",
         "scenario_title": "Attempt Selection Without Interaction",
         "scenario_type": "NEGATIVE",
         "page_name": "dropdown",
@@ -1322,7 +1360,7 @@
         ]
     },
     {
-        "scenario_id": "NEG-006",
+        "scenario_id": "NEG-009",
         "scenario_title": "Upload Without File Selection",
         "scenario_type": "NEGATIVE",
         "page_name": "upload",
@@ -1355,214 +1393,8 @@
         ]
     },
     {
-        "scenario_id": "NEG-007",
-        "scenario_title": "Trigger Alert Without Interaction",
-        "scenario_type": "NEGATIVE",
-        "page_name": "javascript_alerts",
-        "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
-        "confidence_score": 0.73,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": [
-            {
-                "element_name": "Click for JS Alert",
-                "element_type": "button",
-                "locator": {
-                    "id": null,
-                    "name": null,
-                    "xpath": "//button[normalize-space()='Click for JS Alert']",
-                    "css_selector": "button"
-                },
-                "confidence_score": 50.0
-            }
-        ]
-    },
-    {
-        "scenario_id": "NEG-008",
-        "scenario_title": "Trigger Dialogs Without Interaction",
-        "scenario_type": "NEGATIVE",
-        "page_name": "javascript_alerts",
-        "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
-        "confidence_score": 0.6,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "NEG-009",
-        "scenario_title": "Verify No Error on Load",
-        "scenario_type": "NEGATIVE",
-        "page_name": "drag_and_drop",
-        "page_url": "https://the-internet.herokuapp.com/drag_and_drop",
-        "confidence_score": 0.6,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
         "scenario_id": "NEG-010",
-        "scenario_title": "Verify No Data Corruption",
-        "scenario_type": "NEGATIVE",
-        "page_name": "tables",
-        "page_url": "https://the-internet.herokuapp.com/tables",
-        "confidence_score": 0.54,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "NEG-011",
-        "scenario_title": "Verify No Action Errors",
-        "scenario_type": "NEGATIVE",
-        "page_name": "tables",
-        "page_url": "https://the-internet.herokuapp.com/tables",
-        "confidence_score": 0.6,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "NEG-012",
-        "scenario_title": "Verify No Missing Message",
-        "scenario_type": "NEGATIVE",
-        "page_name": "notification_message_rendered",
-        "page_url": "https://the-internet.herokuapp.com/notification_message_rendered",
-        "confidence_score": 0.6,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "NEG-013",
-        "scenario_title": "Verify System Stability",
-        "scenario_type": "NEGATIVE",
-        "page_name": "notification_message_rendered",
-        "page_url": "https://the-internet.herokuapp.com/notification_message_rendered",
-        "confidence_score": 0.6,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "NEG-014",
-        "scenario_title": "Verify Ad Does Not Block Content",
-        "scenario_type": "NEGATIVE",
-        "page_name": "dynamic_content",
-        "page_url": "https://the-internet.herokuapp.com/dynamic_content",
-        "confidence_score": 0.54,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "NEG-015",
-        "scenario_title": "Verify Ad Suppression Persistence",
-        "scenario_type": "NEGATIVE",
-        "page_name": "entry_ad",
-        "page_url": "https://the-internet.herokuapp.com/entry_ad",
-        "confidence_score": 0.54,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "NEG-016",
-        "scenario_title": "Re-enable Without Closing",
-        "scenario_type": "NEGATIVE",
-        "page_name": "entry_ad",
-        "page_url": "https://the-internet.herokuapp.com/entry_ad",
-        "confidence_score": 0.54,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "NEG-017",
-        "scenario_title": "Verify Non-Deterministic State",
-        "scenario_type": "NEGATIVE",
-        "page_name": "typos",
-        "page_url": "https://the-internet.herokuapp.com/typos",
-        "confidence_score": 0.54,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "NEG-018",
-        "scenario_title": "Add Element Without Interaction",
-        "scenario_type": "NEGATIVE",
-        "page_name": "add_remove_elements",
-        "page_url": "https://the-internet.herokuapp.com/add_remove_elements/",
-        "confidence_score": 0.73,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": [
-            {
-                "element_name": "Add Element",
-                "element_type": "button",
-                "locator": {
-                    "id": null,
-                    "name": null,
-                    "xpath": "//button[normalize-space()='Add Element']",
-                    "css_selector": "button"
-                },
-                "confidence_score": 100.0
-            }
-        ]
-    },
-    {
-        "scenario_id": "NEG-019",
-        "scenario_title": "Remove Non-Existent Element",
-        "scenario_type": "NEGATIVE",
-        "page_name": "add_remove_elements",
-        "page_url": "https://the-internet.herokuapp.com/add_remove_elements/",
-        "confidence_score": 0.73,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": [
-            {
-                "element_name": "Add Element",
-                "element_type": "button",
-                "locator": {
-                    "id": null,
-                    "name": null,
-                    "xpath": "//button[normalize-space()='Add Element']",
-                    "css_selector": "button"
-                },
-                "confidence_score": 100.0
-            }
-        ]
-    },
-    {
-        "scenario_id": "NEG-020",
-        "scenario_title": "Hover Outside Target Area",
-        "scenario_type": "NEGATIVE",
-        "page_name": "hovers",
-        "page_url": "https://the-internet.herokuapp.com/hovers",
-        "confidence_score": 0.54,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "NEG-021",
-        "scenario_title": "Invalid Static Parameter",
-        "scenario_type": "NEGATIVE",
-        "page_name": "dynamic_content",
-        "page_url": "https://the-internet.herokuapp.com/dynamic_content",
-        "confidence_score": 0.6,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "NEG-022",
-        "scenario_title": "Enter Non-Numeric Characters",
-        "scenario_type": "NEGATIVE",
-        "page_name": "inputs",
-        "page_url": "https://the-internet.herokuapp.com/inputs",
-        "confidence_score": 0.54,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "NEG-023",
-        "scenario_title": "Slider Interaction Without Focus",
-        "scenario_type": "NEGATIVE",
-        "page_name": "drag_and_drop",
-        "page_url": "https://the-internet.herokuapp.com/drag_and_drop",
-        "confidence_score": 0.54,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
-    },
-    {
-        "scenario_id": "NEG-024",
-        "scenario_title": "Left-Click Context Menu",
+        "scenario_title": "Trigger Alert Without Interaction",
         "scenario_type": "NEGATIVE",
         "page_name": "javascript_alerts",
         "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
@@ -1605,7 +1437,381 @@
         ]
     },
     {
+        "scenario_id": "NEG-011",
+        "scenario_title": "Trigger Dialogs Without Interaction",
+        "scenario_type": "NEGATIVE",
+        "page_name": "javascript_alerts",
+        "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
+        "confidence_score": 1.0,
+        "mapping_quality": "HIGH",
+        "matched_elements": [
+            {
+                "element_name": "Click for JS Alert",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Alert']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            },
+            {
+                "element_name": "Click for JS Confirm",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Confirm']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            },
+            {
+                "element_name": "Click for JS Prompt",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Prompt']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            }
+        ]
+    },
+    {
+        "scenario_id": "NEG-012",
+        "scenario_title": "Verify No Error on Load",
+        "scenario_type": "NEGATIVE",
+        "page_name": "drag_and_drop",
+        "page_url": "https://the-internet.herokuapp.com/drag_and_drop",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "NEG-013",
+        "scenario_title": "Verify No Validation on Static Data",
+        "scenario_type": "NEGATIVE",
+        "page_name": "tables",
+        "page_url": "https://the-internet.herokuapp.com/tables",
+        "confidence_score": 0.54,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "NEG-014",
+        "scenario_title": "Verify No Action Execution",
+        "scenario_type": "NEGATIVE",
+        "page_name": "tables",
+        "page_url": "https://the-internet.herokuapp.com/tables",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "NEG-015",
+        "scenario_title": "Verify No Crash on Load",
+        "scenario_type": "NEGATIVE",
+        "page_name": "notification_message_rendered",
+        "page_url": "https://the-internet.herokuapp.com/notification_message_rendered",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "NEG-016",
+        "scenario_title": "Verify Stability on Load Failure",
+        "scenario_type": "NEGATIVE",
+        "page_name": "notification_message_rendered",
+        "page_url": "https://the-internet.herokuapp.com/notification_message_rendered",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "NEG-017",
+        "scenario_title": "Verify No Ad on Subsequent Load",
+        "scenario_type": "NEGATIVE",
+        "page_name": "infinite_scroll",
+        "page_url": "https://the-internet.herokuapp.com/infinite_scroll",
+        "confidence_score": 0.06,
+        "mapping_quality": "LOW",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "NEG-018",
+        "scenario_title": "Verify No Error on Close",
+        "scenario_type": "NEGATIVE",
+        "page_name": "javascript_alerts",
+        "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
+        "confidence_score": 0.85,
+        "mapping_quality": "HIGH",
+        "matched_elements": [
+            {
+                "element_name": "Click for JS Alert",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Alert']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            },
+            {
+                "element_name": "Click for JS Confirm",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Confirm']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            },
+            {
+                "element_name": "Click for JS Prompt",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Prompt']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            }
+        ]
+    },
+    {
+        "scenario_id": "NEG-019",
+        "scenario_title": "Verify Non-Deterministic Output",
+        "scenario_type": "NEGATIVE",
+        "page_name": "typos",
+        "page_url": "https://the-internet.herokuapp.com/typos",
+        "confidence_score": 0.54,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "NEG-020",
+        "scenario_title": "Remove Non-Existent Element",
+        "scenario_type": "NEGATIVE",
+        "page_name": "add_remove_elements",
+        "page_url": "https://the-internet.herokuapp.com/add_remove_elements/",
+        "confidence_score": 0.73,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": [
+            {
+                "element_name": "Add Element",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Add Element']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 100.0
+            }
+        ]
+    },
+    {
+        "scenario_id": "NEG-021",
+        "scenario_title": "Remove Element Twice",
+        "scenario_type": "NEGATIVE",
+        "page_name": "add_remove_elements",
+        "page_url": "https://the-internet.herokuapp.com/add_remove_elements/",
+        "confidence_score": 0.73,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": [
+            {
+                "element_name": "Add Element",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Add Element']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 100.0
+            }
+        ]
+    },
+    {
+        "scenario_id": "NEG-022",
+        "scenario_title": "Hover Outside Image Area",
+        "scenario_type": "NEGATIVE",
+        "page_name": "hovers",
+        "page_url": "https://the-internet.herokuapp.com/hovers",
+        "confidence_score": 0.54,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "NEG-023",
+        "scenario_title": "Refresh Static Content",
+        "scenario_type": "NEGATIVE",
+        "page_name": "dynamic_content",
+        "page_url": "https://the-internet.herokuapp.com/dynamic_content",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "NEG-024",
+        "scenario_title": "Enter Non-Numeric Characters",
+        "scenario_type": "NEGATIVE",
+        "page_name": "inputs",
+        "page_url": "https://the-internet.herokuapp.com/inputs",
+        "confidence_score": 0.54,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
         "scenario_id": "NEG-025",
+        "scenario_title": "Right-click Outside Box",
+        "scenario_type": "NEGATIVE",
+        "page_name": "javascript_alerts",
+        "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
+        "confidence_score": 1.0,
+        "mapping_quality": "HIGH",
+        "matched_elements": [
+            {
+                "element_name": "Click for JS Alert",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Alert']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            },
+            {
+                "element_name": "Click for JS Confirm",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Confirm']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            },
+            {
+                "element_name": "Click for JS Prompt",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Prompt']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            }
+        ]
+    },
+    {
+        "scenario_id": "NEG-026",
+        "scenario_title": "Mouse Remains in Viewport",
+        "scenario_type": "NEGATIVE",
+        "page_name": "infinite_scroll",
+        "page_url": "https://the-internet.herokuapp.com/infinite_scroll",
+        "confidence_score": 0.3,
+        "mapping_quality": "LOW",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "NEG-027",
+        "scenario_title": "Submit Empty Email",
+        "scenario_type": "NEGATIVE",
+        "page_name": "javascript_alerts",
+        "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
+        "confidence_score": 0.85,
+        "mapping_quality": "HIGH",
+        "matched_elements": [
+            {
+                "element_name": "Click for JS Alert",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Alert']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            },
+            {
+                "element_name": "Click for JS Confirm",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Confirm']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            },
+            {
+                "element_name": "Click for JS Prompt",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Prompt']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            }
+        ]
+    },
+    {
+        "scenario_id": "NEG-028",
+        "scenario_title": "Deny Permission",
+        "scenario_type": "NEGATIVE",
+        "page_name": "javascript_alerts",
+        "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
+        "confidence_score": 1.0,
+        "mapping_quality": "HIGH",
+        "matched_elements": [
+            {
+                "element_name": "Click for JS Alert",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Alert']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 100.0
+            },
+            {
+                "element_name": "Click for JS Confirm",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Confirm']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            },
+            {
+                "element_name": "Click for JS Prompt",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Click for JS Prompt']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 100.0
+            }
+        ]
+    },
+    {
+        "scenario_id": "NEG-029",
         "scenario_title": "Submit Without File",
         "scenario_type": "NEGATIVE",
         "page_name": "upload",
@@ -1638,7 +1844,7 @@
         ]
     },
     {
-        "scenario_id": "NEG-026",
+        "scenario_id": "NEG-030",
         "scenario_title": "Cancel Confirm Dialog",
         "scenario_type": "NEGATIVE",
         "page_name": "javascript_alerts",
@@ -1655,7 +1861,7 @@
                     "xpath": "//button[normalize-space()='Click for JS Alert']",
                     "css_selector": "button"
                 },
-                "confidence_score": 50.0
+                "confidence_score": 100.0
             },
             {
                 "element_name": "Click for JS Confirm",
@@ -1677,13 +1883,13 @@
                     "xpath": "//button[normalize-space()='Click for JS Prompt']",
                     "css_selector": "button"
                 },
-                "confidence_score": 50.0
+                "confidence_score": 100.0
             }
         ]
     },
     {
-        "scenario_id": "NEG-027",
-        "scenario_title": "Deny Geolocation Permission",
+        "scenario_id": "NEG-031",
+        "scenario_title": "Deny Location Permission",
         "scenario_type": "NEGATIVE",
         "page_name": "javascript_alerts",
         "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
@@ -1699,7 +1905,7 @@
                     "xpath": "//button[normalize-space()='Click for JS Alert']",
                     "css_selector": "button"
                 },
-                "confidence_score": 50.0
+                "confidence_score": 100.0
             },
             {
                 "element_name": "Click for JS Confirm",
@@ -1727,7 +1933,7 @@
     },
     {
         "scenario_id": "BND-001",
-        "scenario_title": "Upload Empty File",
+        "scenario_title": "Upload Maximum Allowed File Size",
         "scenario_type": "BOUNDARY",
         "page_name": "upload",
         "page_url": "https://the-internet.herokuapp.com/upload",
@@ -1760,13 +1966,47 @@
     },
     {
         "scenario_id": "BND-002",
-        "scenario_title": "Toggle Multiple Checkboxes",
+        "scenario_title": "Login With Empty Credentials",
         "scenario_type": "BOUNDARY",
-        "page_name": "checkboxes",
-        "page_url": "https://the-internet.herokuapp.com/checkboxes",
-        "confidence_score": 0.6,
-        "mapping_quality": "MEDIUM",
-        "matched_elements": []
+        "page_name": "login",
+        "page_url": "https://the-internet.herokuapp.com/login",
+        "confidence_score": 1.0,
+        "mapping_quality": "HIGH",
+        "matched_elements": [
+            {
+                "element_name": "username",
+                "element_type": "input",
+                "locator": {
+                    "id": "username",
+                    "name": "username",
+                    "xpath": "//*[@id='username']",
+                    "css_selector": "#username"
+                },
+                "confidence_score": 50.0
+            },
+            {
+                "element_name": "password",
+                "element_type": "input",
+                "locator": {
+                    "id": "password",
+                    "name": "password",
+                    "xpath": "//*[@id='password']",
+                    "css_selector": "#password"
+                },
+                "confidence_score": 50.0
+            },
+            {
+                "element_name": "Login",
+                "element_type": "button",
+                "locator": {
+                    "id": null,
+                    "name": null,
+                    "xpath": "//button[normalize-space()='Login']",
+                    "css_selector": "button"
+                },
+                "confidence_score": 50.0
+            }
+        ]
     },
     {
         "scenario_id": "BND-003",
@@ -1792,7 +2032,7 @@
     },
     {
         "scenario_id": "BND-004",
-        "scenario_title": "Load Message After Multiple Attempts",
+        "scenario_title": "Rapid Consecutive Loads",
         "scenario_type": "BOUNDARY",
         "page_name": "notification_message_rendered",
         "page_url": "https://the-internet.herokuapp.com/notification_message_rendered",
@@ -1802,7 +2042,7 @@
     },
     {
         "scenario_id": "BND-005",
-        "scenario_title": "Enter Maximum Integer Value",
+        "scenario_title": "Enter Very Large Number",
         "scenario_type": "BOUNDARY",
         "page_name": "inputs",
         "page_url": "https://the-internet.herokuapp.com/inputs",
@@ -1812,7 +2052,7 @@
     },
     {
         "scenario_id": "BND-006",
-        "scenario_title": "Slider Minimum and Maximum Limits",
+        "scenario_title": "Slider Minimum Value",
         "scenario_type": "BOUNDARY",
         "page_name": "drag_and_drop",
         "page_url": "https://the-internet.herokuapp.com/drag_and_drop",
@@ -1822,6 +2062,16 @@
     },
     {
         "scenario_id": "BND-007",
+        "scenario_title": "Slider Maximum Value",
+        "scenario_type": "BOUNDARY",
+        "page_name": "drag_and_drop",
+        "page_url": "https://the-internet.herokuapp.com/drag_and_drop",
+        "confidence_score": 0.6,
+        "mapping_quality": "MEDIUM",
+        "matched_elements": []
+    },
+    {
+        "scenario_id": "BND-008",
         "scenario_title": "Login With Empty Fields",
         "scenario_type": "BOUNDARY",
         "page_name": "login",
@@ -1865,7 +2115,7 @@
         ]
     },
     {
-        "scenario_id": "BND-008",
+        "scenario_id": "BND-009",
         "scenario_title": "Upload Large File",
         "scenario_type": "BOUNDARY",
         "page_name": "upload",
@@ -1898,7 +2148,7 @@
         ]
     },
     {
-        "scenario_id": "BND-009",
+        "scenario_id": "BND-010",
         "scenario_title": "Rapid Dialog Triggering",
         "scenario_type": "BOUNDARY",
         "page_name": "javascript_alerts",
@@ -1926,7 +2176,7 @@
                     "xpath": "//button[normalize-space()='Click for JS Confirm']",
                     "css_selector": "button"
                 },
-                "confidence_score": 50.0
+                "confidence_score": 100.0
             },
             {
                 "element_name": "Click for JS Prompt",
@@ -1937,12 +2187,12 @@
                     "xpath": "//button[normalize-space()='Click for JS Prompt']",
                     "css_selector": "button"
                 },
-                "confidence_score": 50.0
+                "confidence_score": 100.0
             }
         ]
     },
     {
-        "scenario_id": "BND-010",
+        "scenario_id": "BND-011",
         "scenario_title": "Exceed Slider Extremes",
         "scenario_type": "BOUNDARY",
         "page_name": "horizontal_slider",

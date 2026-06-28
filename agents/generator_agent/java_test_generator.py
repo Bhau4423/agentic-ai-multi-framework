@@ -1,6 +1,10 @@
 import re
 from pathlib import Path
 
+from agents.generator_agent.output_path import (
+    OutputPath
+)
+
 from models.semantic_mapping_model import (
     SemanticMapping,
     SemanticElement
@@ -363,7 +367,7 @@ class JavaTestGenerator:
     ):
 
         output_dir = Path(
-            "generated_framework/tests"
+            f"{OutputPath.get_root()}/tests"
         )
 
         output_dir.mkdir(

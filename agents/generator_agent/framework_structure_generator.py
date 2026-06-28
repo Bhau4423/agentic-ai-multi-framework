@@ -1,28 +1,54 @@
 from pathlib import Path
 
+from agents.generator_agent.framework_selector import (
+    FrameworkSelector
+)
+
 
 class FrameworkStructureGenerator:
 
     @staticmethod
     def create():
 
+        framework = (
+            FrameworkSelector.get_framework()
+        )
+
+        if framework == "java-selenium":
+
+            root_folder = (
+                "generated_framework/java_selenium"
+            )
+
+        elif framework == "python-playwright":
+
+            root_folder = (
+                "generated_framework/python_playwright"
+            )
+
+        else:
+
+            raise ValueError(
+                f"Unsupported framework: {framework}"
+            )
+
         folders = [
 
-            "generated_framework/base",
+            f"{root_folder}/base",
 
-            "generated_framework/pages",
+            f"{root_folder}/pages",
 
-            "generated_framework/tests",
+            f"{root_folder}/tests",
 
-            "generated_framework/config",
+            f"{root_folder}/config",
 
-            "generated_framework/utils",
+            f"{root_folder}/utils",
 
-            "generated_framework/data",
+            f"{root_folder}/data",
 
-            "generated_framework/reports",
+            f"{root_folder}/reports",
 
-            "generated_framework/traceability"
+            f"{root_folder}/traceability"
         ]
 
         for folder in folders:

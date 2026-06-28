@@ -10,6 +10,12 @@ class SemanticDictionary:
             "credential"
         ],
 
+        "logout": [
+            "signout",
+            "logoff",
+            "exit"
+        ],
+
         "upload": [
             "file",
             "browse",
@@ -17,10 +23,35 @@ class SemanticDictionary:
             "document"
         ],
 
+        "download": [
+            "file",
+            "document",
+            "save"
+        ],
+
         "alert": [
             "popup",
             "dialog",
             "message"
+        ],
+
+        "javascript": [
+            "alert",
+            "prompt",
+            "confirm",
+            "dialog"
+        ],
+
+        "confirm": [
+            "dialog",
+            "popup",
+            "alert"
+        ],
+
+        "prompt": [
+            "dialog",
+            "popup",
+            "alert"
         ],
 
         "checkbox": [
@@ -39,6 +70,56 @@ class SemanticDictionary:
             "range",
             "drag",
             "move"
+        ],
+
+        "drag": [
+            "drop",
+            "move",
+            "dragdrop"
+        ],
+
+        "drop": [
+            "drag",
+            "dragdrop",
+            "move"
+        ],
+
+        "hover": [
+            "mouseover",
+            "mouseenter",
+            "mouse",
+            "pointer",
+            "details",
+            "avatar"
+        ],
+
+        "mouse": [
+            "hover",
+            "mouseover",
+            "mouseout",
+            "mouseenter",
+            "mouseleave",
+            "pointer"
+        ],
+
+        "mouseout": [
+            "mouseleave",
+            "mouse",
+            "leave",
+            "exit"
+        ],
+
+        "details": [
+            "information",
+            "profile",
+            "description",
+            "tooltip"
+        ],
+
+        "avatar": [
+            "profile",
+            "user",
+            "image"
         ],
 
         "button": [
@@ -63,6 +144,62 @@ class SemanticDictionary:
         "footer": [
             "bottom",
             "copyright"
+        ],
+
+        "link": [
+            "hyperlink",
+            "url",
+            "navigate"
+        ],
+
+        "form": [
+            "input",
+            "field",
+            "entry"
+        ],
+
+        "input": [
+            "textbox",
+            "field",
+            "text"
+        ],
+
+        "dynamic": [
+            "loading",
+            "content",
+            "ajax"
+        ],
+
+        "loading": [
+            "dynamic",
+            "content"
+        ],
+
+        "content": [
+            "dynamic",
+            "loading"
+        ],
+
+        "infinite": [
+            "scroll",
+            "continuous"
+        ],
+
+        "scroll": [
+            "infinite",
+            "page"
+        ],
+
+        "geolocation": [
+            "location",
+            "gps",
+            "coordinates"
+        ],
+
+        "location": [
+            "geolocation",
+            "gps",
+            "coordinates"
         ]
     }
 

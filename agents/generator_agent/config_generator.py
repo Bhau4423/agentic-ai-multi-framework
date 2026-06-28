@@ -1,5 +1,13 @@
+
 from pathlib import Path
 
+from agents.generator_agent.output_path import (
+    OutputPath
+)
+
+from agents.generator_agent.requirement_data_loader import (
+    RequirementDataLoader
+)
 
 class ConfigGenerator:
 
@@ -8,6 +16,10 @@ class ConfigGenerator:
 
         lines = []
 
+        base_url = (
+            RequirementDataLoader.get_base_url()
+        )
+
         lines.append(
             "browser=chrome"
         )
@@ -15,8 +27,8 @@ class ConfigGenerator:
         lines.append("")
 
         lines.append(
-            "baseUrl=https://practicetestautomation.com/practice-test-login/"
-        )
+            f"baseUrl={base_url}"
+        ) 
 
         lines.append("")
 
@@ -24,13 +36,14 @@ class ConfigGenerator:
             "timeout=10"
         )
 
+    
         return "\n".join(lines)
 
     @staticmethod
     def save():
 
         output_dir = Path(
-            "generated_framework/config"
+            f"{OutputPath.get_root()}/config"
         )
 
         output_dir.mkdir(

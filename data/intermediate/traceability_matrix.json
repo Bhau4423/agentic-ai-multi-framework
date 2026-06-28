@@ -33,20 +33,17 @@
         "scenario_ids": [
             "POS-003",
             "POS-004",
-            "POS-014",
-            "POS-051",
             "NEG-002",
-            "NEG-006",
-            "NEG-025",
+            "NEG-009",
+            "NEG-029",
             "BND-001",
-            "BND-008"
+            "BND-009"
         ],
         "page_name": "upload",
         "page_url": "https://the-internet.herokuapp.com/upload",
         "mapped_elements": [
             "file",
-            "file-submit",
-            "input_2"
+            "file-submit"
         ]
     },
     {
@@ -61,8 +58,8 @@
         "scenario_ids": [
             "POS-005",
             "POS-006",
-            "POS-049",
             "POS-050",
+            "POS-051",
             "NEG-003"
         ],
         "page_name": "download",
@@ -78,7 +75,8 @@
         ],
         "scenario_ids": [
             "POS-007",
-            "POS-008"
+            "POS-008",
+            "NEG-004"
         ],
         "page_name": "dynamic_content",
         "page_url": "https://the-internet.herokuapp.com/dynamic_content",
@@ -95,9 +93,13 @@
             "AC-009",
             "AC-010"
         ],
-        "scenario_ids": [],
-        "page_name": null,
-        "page_url": null,
+        "scenario_ids": [
+            "POS-009",
+            "POS-010",
+            "NEG-005"
+        ],
+        "page_name": "infinite_scroll",
+        "page_url": "https://the-internet.herokuapp.com/infinite_scroll",
         "mapped_elements": []
     },
     {
@@ -108,9 +110,9 @@
             "AC-012"
         ],
         "scenario_ids": [
-            "POS-009",
-            "POS-010",
-            "BND-002"
+            "POS-011",
+            "POS-012",
+            "NEG-006"
         ],
         "page_name": "checkboxes",
         "page_url": "https://the-internet.herokuapp.com/checkboxes",
@@ -127,8 +129,9 @@
             "AC-014"
         ],
         "scenario_ids": [
-            "POS-011",
-            "POS-012"
+            "POS-013",
+            "POS-014",
+            "BND-002"
         ],
         "page_name": "login",
         "page_url": "https://the-internet.herokuapp.com/login",
@@ -148,7 +151,7 @@
             "AC-068"
         ],
         "scenario_ids": [
-            "BND-007"
+            "BND-008"
         ],
         "page_name": "login",
         "page_url": "https://the-internet.herokuapp.com/login",
@@ -166,7 +169,7 @@
             "AC-018"
         ],
         "scenario_ids": [
-            "NEG-004"
+            "NEG-007"
         ],
         "page_name": "login",
         "page_url": "https://the-internet.herokuapp.com/login",
@@ -184,8 +187,8 @@
             "AC-020"
         ],
         "scenario_ids": [
-            "POS-013",
-            "NEG-005",
+            "POS-015",
+            "NEG-008",
             "BND-003"
         ],
         "page_name": "dropdown",
@@ -202,9 +205,9 @@
             "AC-024"
         ],
         "scenario_ids": [
-            "POS-015",
             "POS-016",
-            "NEG-007"
+            "POS-017",
+            "NEG-010"
         ],
         "page_name": "javascript_alerts",
         "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
@@ -222,9 +225,9 @@
             "AC-026"
         ],
         "scenario_ids": [
-            "POS-017",
             "POS-018",
-            "NEG-008"
+            "POS-019",
+            "NEG-011"
         ],
         "page_name": "javascript_alerts",
         "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
@@ -242,9 +245,9 @@
             "AC-028"
         ],
         "scenario_ids": [
-            "POS-019",
             "POS-020",
-            "NEG-009"
+            "POS-021",
+            "NEG-012"
         ],
         "page_name": "drag_and_drop",
         "page_url": "https://the-internet.herokuapp.com/drag_and_drop",
@@ -258,9 +261,9 @@
             "AC-030"
         ],
         "scenario_ids": [
-            "POS-021",
             "POS-022",
-            "NEG-010"
+            "POS-023",
+            "NEG-013"
         ],
         "page_name": "tables",
         "page_url": "https://the-internet.herokuapp.com/tables",
@@ -274,9 +277,9 @@
             "AC-032"
         ],
         "scenario_ids": [
-            "POS-023",
             "POS-024",
-            "NEG-011"
+            "POS-025",
+            "NEG-014"
         ],
         "page_name": "tables",
         "page_url": "https://the-internet.herokuapp.com/tables",
@@ -290,9 +293,9 @@
             "AC-034"
         ],
         "scenario_ids": [
-            "POS-025",
             "POS-026",
-            "NEG-012"
+            "POS-027",
+            "NEG-015"
         ],
         "page_name": "notification_message_rendered",
         "page_url": "https://the-internet.herokuapp.com/notification_message_rendered",
@@ -306,18 +309,14 @@
             "AC-036"
         ],
         "scenario_ids": [
-            "POS-027",
             "POS-028",
-            "NEG-013",
+            "POS-029",
+            "NEG-016",
             "BND-004"
         ],
         "page_name": "notification_message_rendered",
         "page_url": "https://the-internet.herokuapp.com/notification_message_rendered",
-        "mapped_elements": [
-            "Click for JS Alert",
-            "Click for JS Confirm",
-            "Click for JS Prompt"
-        ]
+        "mapped_elements": []
     },
     {
         "requirement_id": "FR-018",
@@ -327,9 +326,9 @@
             "AC-038"
         ],
         "scenario_ids": [
-            "POS-029",
             "POS-030",
-            "NEG-014"
+            "POS-031",
+            "NEG-017"
         ],
         "page_name": "entry_ad",
         "page_url": "https://the-internet.herokuapp.com/entry_ad",
@@ -343,13 +342,17 @@
             "AC-040"
         ],
         "scenario_ids": [
-            "POS-031",
             "POS-032",
-            "NEG-015"
+            "POS-033",
+            "NEG-018"
         ],
         "page_name": "entry_ad",
         "page_url": "https://the-internet.herokuapp.com/entry_ad",
-        "mapped_elements": []
+        "mapped_elements": [
+            "Click for JS Alert",
+            "Click for JS Confirm",
+            "Click for JS Prompt"
+        ]
     },
     {
         "requirement_id": "FR-020",
@@ -359,9 +362,8 @@
             "AC-042"
         ],
         "scenario_ids": [
-            "POS-033",
             "POS-034",
-            "NEG-016"
+            "POS-035"
         ],
         "page_name": "entry_ad",
         "page_url": "https://the-internet.herokuapp.com/entry_ad",
@@ -375,7 +377,7 @@
             "AC-044"
         ],
         "scenario_ids": [
-            "NEG-017"
+            "NEG-019"
         ],
         "page_name": "typos",
         "page_url": "https://the-internet.herokuapp.com/typos",
@@ -389,9 +391,9 @@
             "AC-046"
         ],
         "scenario_ids": [
-            "POS-035",
             "POS-036",
-            "NEG-018"
+            "POS-037",
+            "NEG-020"
         ],
         "page_name": "add_remove_elements",
         "page_url": "https://the-internet.herokuapp.com/add_remove_elements/",
@@ -407,9 +409,9 @@
             "AC-048"
         ],
         "scenario_ids": [
-            "POS-037",
             "POS-038",
-            "NEG-019"
+            "POS-039",
+            "NEG-021"
         ],
         "page_name": "add_remove_elements",
         "page_url": "https://the-internet.herokuapp.com/add_remove_elements/",
@@ -425,9 +427,9 @@
             "AC-050"
         ],
         "scenario_ids": [
-            "POS-039",
             "POS-040",
-            "NEG-020"
+            "POS-041",
+            "NEG-022"
         ],
         "page_name": "hovers",
         "page_url": "https://the-internet.herokuapp.com/hovers",
@@ -441,9 +443,9 @@
             "AC-052"
         ],
         "scenario_ids": [
-            "POS-041",
             "POS-042",
-            "NEG-021"
+            "POS-043",
+            "NEG-023"
         ],
         "page_name": "dynamic_content",
         "page_url": "https://the-internet.herokuapp.com/dynamic_content",
@@ -457,9 +459,9 @@
             "AC-054"
         ],
         "scenario_ids": [
-            "POS-043",
             "POS-044",
-            "NEG-022",
+            "POS-045",
+            "NEG-024",
             "BND-005"
         ],
         "page_name": "inputs",
@@ -476,12 +478,12 @@
             "AC-074"
         ],
         "scenario_ids": [
-            "POS-045",
             "POS-046",
-            "POS-053",
-            "NEG-023",
+            "POS-047",
+            "POS-055",
             "BND-006",
-            "BND-010"
+            "BND-007",
+            "BND-011"
         ],
         "page_name": "drag_and_drop",
         "page_url": "https://the-internet.herokuapp.com/drag_and_drop",
@@ -495,9 +497,9 @@
             "AC-058"
         ],
         "scenario_ids": [
-            "POS-047",
             "POS-048",
-            "NEG-024"
+            "POS-049",
+            "NEG-025"
         ],
         "page_name": "javascript_alerts",
         "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
@@ -514,9 +516,11 @@
             "AC-059",
             "AC-060"
         ],
-        "scenario_ids": [],
-        "page_name": null,
-        "page_url": null,
+        "scenario_ids": [
+            "NEG-026"
+        ],
+        "page_name": "infinite_scroll",
+        "page_url": "https://the-internet.herokuapp.com/infinite_scroll",
         "mapped_elements": []
     },
     {
@@ -526,10 +530,16 @@
             "AC-063",
             "AC-064"
         ],
-        "scenario_ids": [],
-        "page_name": null,
-        "page_url": null,
-        "mapped_elements": []
+        "scenario_ids": [
+            "NEG-027"
+        ],
+        "page_name": "javascript_alerts",
+        "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
+        "mapped_elements": [
+            "Click for JS Alert",
+            "Click for JS Confirm",
+            "Click for JS Prompt"
+        ]
     },
     {
         "requirement_id": "FR-031",
@@ -541,10 +551,13 @@
             "AC-078"
         ],
         "scenario_ids": [
-            "NEG-027"
+            "POS-052",
+            "POS-053",
+            "NEG-028",
+            "NEG-031"
         ],
-        "page_name": "javascript_alerts",
-        "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
+        "page_name": "geolocation",
+        "page_url": "https://the-internet.herokuapp.com/geolocation",
         "mapped_elements": [
             "Click for JS Alert",
             "Click for JS Confirm",
@@ -559,9 +572,9 @@
             "AC-072"
         ],
         "scenario_ids": [
-            "POS-052",
-            "NEG-026",
-            "BND-009"
+            "POS-054",
+            "NEG-030",
+            "BND-010"
         ],
         "page_name": "javascript_alerts",
         "page_url": "https://the-internet.herokuapp.com/javascript_alerts",
@@ -579,7 +592,7 @@
             "AC-076"
         ],
         "scenario_ids": [
-            "POS-054"
+            "POS-056"
         ],
         "page_name": "infinite_scroll",
         "page_url": "https://the-internet.herokuapp.com/infinite_scroll",
@@ -587,7 +600,7 @@
     },
     {
         "requirement_id": "FR-034",
-        "requirement_title": "New Window Management",
+        "requirement_title": "Window Management",
         "acceptance_criteria_ids": [
             "AC-079",
             "AC-080"

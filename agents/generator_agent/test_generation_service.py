@@ -6,6 +6,14 @@ from agents.generator_agent.java_test_generator import (
     JavaTestGenerator
 )
 
+from agents.generator_agent.playwright_test_generator import (
+    PlaywrightTestGenerator
+)
+
+from agents.generator_agent.framework_selector import (
+    FrameworkSelector
+)
+
 
 class TestGenerationService:
 
@@ -31,11 +39,31 @@ class TestGenerationService:
         #     f"{semantic_mapping.confidence_score}"
         # )
 
-        file_path = (
-            JavaTestGenerator.save(
-                semantic_mapping
-            )
+        framework = (
+            FrameworkSelector.get_framework()
         )
+
+        if framework == "java-selenium":
+
+            file_path = (
+                JavaTestGenerator.save(
+                    semantic_mapping
+                )
+            )
+
+        elif framework == "python-playwright":
+
+            file_path = (
+                PlaywrightTestGenerator.save(
+                    semantic_mapping
+                )
+            )
+
+        else:
+
+            raise ValueError(
+                f"Unsupported Framework: {framework}"
+            )
 
         return {
 

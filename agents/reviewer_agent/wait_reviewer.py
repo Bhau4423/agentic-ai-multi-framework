@@ -9,6 +9,10 @@ from agents.reviewer_agent.review_file_provider import (
     ReviewFileProvider
 )
 
+from agents.generator_agent.framework_selector import (
+    FrameworkSelector
+)
+
 
 class WaitReviewer:
 
@@ -30,24 +34,55 @@ class WaitReviewer:
 
         finding_counter = 1
 
-        interaction_keywords = [
+        framework = (
+            FrameworkSelector.get_framework()
+        )
 
-            ".click(",
-            ".sendKeys(",
-            ".clear(",
-            ".submit(",
-            ".selectByVisibleText(",
-            ".selectByValue(",
-            ".selectByIndex("
-        ]
+        if framework == "java-selenium":
 
-        wait_keywords = [
+            interaction_keywords = [
 
-            "elementToBeClickable",
-            "visibilityOf",
-            "presenceOfElementLocated",
-            "visibilityOfElementLocated"
-        ]
+                ".click(",
+                ".sendKeys(",
+                ".clear(",
+                ".submit(",
+                ".selectByVisibleText(",
+                ".selectByValue(",
+                ".selectByIndex("
+            ]
+
+        else:
+
+            interaction_keywords = [
+
+                ".click(",
+                ".fill(",
+                ".check(",
+                ".uncheck(",
+                ".select_option(",
+                ".set_input_files("
+            ]
+
+        if framework == "java-selenium":
+
+            wait_keywords = [
+
+                "elementToBeClickable",
+                "visibilityOf",
+                "presenceOfElementLocated",
+                "visibilityOfElementLocated",
+                "wait.until("
+           ]
+
+        else:
+
+            wait_keywords = [
+
+                ".wait_for(",
+                "wait_for_load_state(",
+                "wait_for_selector(",
+                "expect("
+            ]
 
         for java_file in java_files:
 
@@ -209,13 +244,24 @@ class WaitReviewer:
 
             for line in cleaned_lines:
 
-                if "wait.until(" in line:
+                for keyword in wait_keywords:
 
-                    contains_wait = True
+                    if keyword in line:
 
-                if "page.get_" in line:
+                        contains_wait = True
+                        break
 
-                    contains_page_element = True
+                if framework == "java-selenium":
+
+                    if "page.get_" in line:
+
+                        contains_page_element = True
+
+                else:
+
+                    if "page." in line:
+
+                        contains_page_element = True
 
             if (
 
