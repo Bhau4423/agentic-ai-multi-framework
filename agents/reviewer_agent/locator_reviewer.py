@@ -105,19 +105,53 @@ class LocatorReviewer:
 
     @staticmethod
     def extract_getters(
-        java_content: str
+        content: str
     ):
 
-        pattern = (
-            r"public WebElement get_(\w+)\("
+        framework = (
+            FrameworkSelector.get_framework()
         )
 
-        return set(
-            re.findall(
-                pattern,
-                java_content
+        if framework == "java-selenium":
+
+            pattern = (
+                r"public WebElement get_(\w+)\("
             )
-        )
+
+            return set(
+                re.findall(
+                    pattern,
+                    content
+                )
+            )
+
+        methods = set()
+
+        patterns = [
+
+            r"def enter_(\w+)\(",
+
+            r"def click_(\w+)\(",
+
+            r"def select_(\w+)\(",
+
+            r"def check_(\w+)\(",
+
+            r"def uncheck_(\w+)\(",
+
+            r"def is_(\w+)_visible\("
+        ]
+
+        for pattern in patterns:
+
+            methods.update(
+                re.findall(
+                    pattern,
+                    content
+                )
+            )
+
+        return methods
 
     @staticmethod
     def review():
@@ -187,17 +221,31 @@ class LocatorReviewer:
                             severity=
                             "HIGH",
 
-                            category=
-                            "LOCATOR_MISSING_GETTER",
+                            category=(
+
+                                "LOCATOR_MISSING_METHOD"
+
+                                if framework == "python-playwright"
+
+                                else
+
+                                "LOCATOR_MISSING_GETTER"
+                            ),
 
                             file_name=
                             java_file.name,
 
-                            description=
-                            f"Getter missing for locator: {element}",
+                            description=(
+                                f"Missing page method for locator: {element}"
+                                if framework == "python-playwright"
+                                else f"Getter missing for locator: {element}"
+                            ),
 
-                            recommendation=
-                            "Generate getter method.",
+                            recommendation=(
+                                "Generate page action method."
+                                if framework == "python-playwright"
+                                else "Generate getter method."
+                            ),
 
                             impacted_component=
                             "Page Object",

@@ -49,7 +49,29 @@ class AssertionReviewer:
 
         elif framework == "python-playwright":
 
-            pattern = r"\bassert\b"
+            patterns = [
+
+                r"\bassert\b",
+
+                r"\bexpect\s*\(",
+
+                r"\.to_be_visible\s*\(",
+
+                r"\.to_have_url\s*\(",
+
+                r"\.to_have_text\s*\(",
+
+                r"\.to_contain_text\s*\(",
+
+                r"\.to_have_value\s*\(",
+
+                r"\.to_be_checked\s*\("
+            ]
+
+            return any(
+                re.search(pattern, executable_content)
+                for pattern in patterns
+            )
 
         else:
 

@@ -54,7 +54,7 @@ class PlaywrightPageGenerator:
         element_name: str
     ):
 
-        return (
+        element_name = (
             element_name
             .strip()
             .replace(" ", "_")
@@ -64,6 +64,23 @@ class PlaywrightPageGenerator:
             .lower()
         )
 
+    # Replace all non-alphanumeric characters with "_"
+        element_name = re.sub(
+            r"[^a-z0-9_]",
+            "_",
+            element_name
+        )
+
+    # Collapse multiple underscores into one
+        element_name = re.sub(
+            r"_+",
+            "_",
+            element_name
+        )
+
+    # Remove leading/trailing underscores
+        return element_name.strip("_")
+    
     @staticmethod
     def to_pascal_case(
         text: str
@@ -247,6 +264,10 @@ class PlaywrightPageGenerator:
                 )
 
                 lines.append(
+                    f"        self.{field_name}.wait_for()"
+                )
+
+                lines.append(
                     f"        self.{field_name}.fill(value)"
                 )
 
@@ -261,6 +282,10 @@ class PlaywrightPageGenerator:
                 )
 
                 lines.append(
+                    f"        self.{field_name}.wait_for()"
+                )
+
+                lines.append(
                     f"        self.{field_name}.click()"
                 )
 
@@ -272,6 +297,10 @@ class PlaywrightPageGenerator:
 
                 lines.append(
                     f"    def select_{field_name}(self, value):"
+                )
+
+                lines.append(
+                    f"        self.{field_name}.wait_for()"
                 )
 
                 lines.append(
@@ -293,6 +322,10 @@ class PlaywrightPageGenerator:
                 )
 
                 lines.append(
+                    f"        self.{field_name}.wait_for()"
+                )
+
+                lines.append(
                     f"            self.{field_name}.check()"
                 )
 
@@ -304,6 +337,10 @@ class PlaywrightPageGenerator:
 
                 lines.append(
                     f"    def select_{field_name}(self):"
+                )
+
+                lines.append(
+                    f"        self.{field_name}.wait_for()"
                 )
 
                 lines.append(

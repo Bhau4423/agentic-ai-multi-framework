@@ -1,6 +1,6 @@
 from langchain_google_genai import ChatGoogleGenerativeAI
 
-from configs.settings import Settings
+from config.settings import Settings
 
 
 class LLMService:

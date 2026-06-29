@@ -201,6 +201,8 @@ class SemanticDictionary:
             "gps",
             "coordinates"
         ]
+         
+         
     }
 
     @staticmethod

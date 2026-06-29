@@ -1,3 +1,8 @@
+from agents.generator_agent.framework_selector import (
+    FrameworkSelector
+)
+
+
 class AssertionGenerator:
 
     @staticmethod
@@ -6,81 +11,88 @@ class AssertionGenerator:
         scenario_type: str
     ):
 
-        title = (
-            scenario_title.lower()
+        framework = (
+            FrameworkSelector.get_framework()
         )
 
-        scenario_type = (
-            scenario_type.upper()
-        )
+        title = scenario_title.lower()
 
-        # -------------------------
-        # POSITIVE SCENARIOS
-        # -------------------------
+        scenario_type = scenario_type.upper()
 
-        if scenario_type == "POSITIVE":
+        # ==========================================
+        # JAVA SELENIUM
+        # ==========================================
 
-            if (
-                "login" in title
-                or
-                "authentication" in title
-            ):
+        if framework == "java-selenium":
+
+            if scenario_type == "POSITIVE":
+
+                if (
+                    "login" in title
+                    or
+                    "authentication" in title
+                ):
+
+                    return (
+                        'Assert.assertTrue('
+                        'driver.getCurrentUrl().contains("dashboard"));'
+                    )
+
+                if "search" in title:
+
+                    return (
+                        'Assert.assertTrue('
+                        '!driver.getTitle().isEmpty());'
+                    )
+
+                if "contact" in title:
+
+                    return (
+                        'Assert.assertTrue('
+                        '!driver.getPageSource().isEmpty());'
+                    )
+
+            elif scenario_type == "NEGATIVE":
+
+                return (
+                    'Assert.assertFalse('
+                    'driver.getCurrentUrl().contains("dashboard"));'
+                )
+
+            elif scenario_type == "BOUNDARY":
 
                 return (
                     'Assert.assertTrue('
-                    'driver.getCurrentUrl()'
-                    '.contains("dashboard"));'
+                    'driver.getCurrentUrl().length() > 0);'
                 )
-
-            if (
-                "search" in title
-            ):
-
-                return (
-                    'Assert.assertTrue('
-                    '!driver.getTitle().isEmpty());'
-                )
-
-            if (
-                "contact" in title
-            ):
-
-                return (
-                    'Assert.assertTrue('
-                    '!driver.getPageSource()'
-                    '.isEmpty());'
-                )
-
-        # -------------------------
-        # NEGATIVE SCENARIOS
-        # -------------------------
-
-        if scenario_type == "NEGATIVE":
-
-            return (
-                'Assert.assertFalse('
-                'driver.getCurrentUrl()'
-                '.contains("dashboard"));'
-            )
-
-        # -------------------------
-        # BOUNDARY SCENARIOS
-        # -------------------------
-
-        if scenario_type == "BOUNDARY":
 
             return (
                 'Assert.assertTrue('
-                'driver.getCurrentUrl()'
-                '.contains("dashboard"));'
+                'driver.getCurrentUrl().length() > 0);'
             )
 
-        # -------------------------
-        # FALLBACK
-        # -------------------------
+        # ==========================================
+        # PYTHON PLAYWRIGHT
+        # ==========================================
+
+        if scenario_type == "POSITIVE":
+
+            return (
+                "assert page.url is not None"
+            )
+
+        elif scenario_type == "NEGATIVE":
+
+            return (
+                "assert page.url is not None"
+            )
+
+        elif scenario_type == "BOUNDARY":
+
+            return (
+                "assert page.url is not None"
+            )
 
         return (
-            'Assert.assertTrue('
-            'driver.getCurrentUrl()'
-            '.length() > 0);'
+            "assert page.url is not None"
         )

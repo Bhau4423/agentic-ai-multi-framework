@@ -179,7 +179,7 @@ class PlaywrightTestGenerator:
             element_name
         )
 
-        return (
+        element_name = (
             element_name
             .strip()
             .replace(" ", "_")
@@ -188,6 +188,10 @@ class PlaywrightTestGenerator:
             .replace("]", "_")
             .lower()
         )
+
+        element_name = re.sub(r"_+", "_", element_name)
+
+        return element_name.strip("_")
     
     @staticmethod
     def generate_action(
@@ -272,6 +276,10 @@ class PlaywrightTestGenerator:
     # -------------------------
 
         lines.append(
+            "from playwright.sync_api import expect"
+        )
+
+        lines.append(
             f"from pages.{page_module} import {page_class}"
         )
 
@@ -289,6 +297,16 @@ class PlaywrightTestGenerator:
 
         lines.append(
             f"    login_page = {page_class}(page)"
+        )
+
+        lines.append("")
+
+        # -------------------------
+        # INITIAL PAGE WAIT
+        # -------------------------
+
+        lines.append(
+            '    page.wait_for_load_state("networkidle")'
         )
 
         lines.append("")
@@ -315,17 +333,37 @@ class PlaywrightTestGenerator:
                     f"    {action_code}"
                 )
 
+    # -------------------------
+    # WAIT
+    # -------------------------
+
+                wait_code = WaitGenerator.generate(
+                    element.action_type,
+                    element.element_name
+                )
+
+                if wait_code:
+
+                    lines.append(
+                        f"    {wait_code}"
+                    )
+
                 lines.append("")
 
     # -------------------------
     # ASSERTIONS
     # -------------------------
 
-        lines.append(
-            "    # TODO: Add Assertions"
+        assertion = AssertionGenerator.generate(
+            semantic_mapping.scenario_title,
+            semantic_mapping.scenario_type
         )
 
-        lines.append("")
+        lines.append(
+            f"    {assertion}"
+        )
+
+        lines.append("")    
 
         return "\n".join(
             lines
@@ -346,9 +384,15 @@ class PlaywrightTestGenerator:
             exist_ok=True
         )
 
-        file_name = (
+        class_name = (
             PlaywrightTestGenerator.create_class_name(
                 semantic_mapping.scenario_title
+            )
+        ) 
+
+        file_name = (
+            PlaywrightPageGenerator.to_snake_case(
+                class_name
             )
             + ".py"
         )

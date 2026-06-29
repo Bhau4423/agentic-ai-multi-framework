@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-import re
+
 from models.review_finding_model import (
     ReviewFinding
 )
@@ -9,8 +9,20 @@ from agents.reviewer_agent.review_file_provider import (
     ReviewFileProvider
 )
 
+from agents.generator_agent.framework_selector import (
+    FrameworkSelector
+)
+
 from agents.generator_agent.java_test_generator import (
     JavaTestGenerator
+)
+
+from agents.generator_agent.playwright_test_generator import (
+    PlaywrightTestGenerator
+)
+
+from agents.generator_agent.playwright_page_generator import (
+    PlaywrightPageGenerator
 )
 
 
@@ -67,13 +79,40 @@ class TraceabilityReviewer:
         scenario_title: str
     ):
 
-        return (
-            JavaTestGenerator.create_class_name(
+        framework = (
+            FrameworkSelector.get_framework()
+        )
+
+        # -------------------------
+        # JAVA SELENIUM
+        # -------------------------
+
+        if framework == "java-selenium":
+
+            return (
+                JavaTestGenerator.create_class_name(
+                    scenario_title
+                )
+                + ".java"
+            )
+
+        # -------------------------
+        # PYTHON PLAYWRIGHT
+        # -------------------------
+
+        class_name = (
+            PlaywrightTestGenerator.create_class_name(
                 scenario_title
             )
-            + ".java"
         )
-    
+
+        return (
+            PlaywrightPageGenerator.to_snake_case(
+                class_name
+            )
+            + ".py"
+        )
+
     @staticmethod
     def review():
 
@@ -83,18 +122,17 @@ class TraceabilityReviewer:
             TraceabilityReviewer.load_scenarios()
         )
 
-        java_files = (
+        generated_files = (
             ReviewFileProvider
             .get_generated_test_files()
         )
 
-        generated_tests = set()
+        generated_tests = {
 
-        for java_file in java_files:
+            file.name
 
-            generated_tests.add(
-                java_file.name
-            )
+            for file in generated_files
+        }
 
         finding_counter = 1
 

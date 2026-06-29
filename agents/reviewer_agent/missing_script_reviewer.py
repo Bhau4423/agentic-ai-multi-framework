@@ -9,6 +9,14 @@ from agents.reviewer_agent.review_file_provider import (
     ReviewFileProvider
 )
 
+from agents.generator_agent.framework_selector import (
+    FrameworkSelector
+)
+
+from agents.generator_agent.playwright_page_generator import (
+    PlaywrightPageGenerator
+)
+
 
 class MissingScriptReviewer:
 
@@ -73,9 +81,32 @@ class MissingScriptReviewer:
                 word.capitalize()
             )
 
+        framework = (
+            FrameworkSelector.get_framework()
+        )
+
+        # -------------------------
+        # JAVA SELENIUM
+        # -------------------------
+
+        if framework == "java-selenium":
+
+            return (
+                class_name
+                + "Test.java"
+            )
+
+        # -------------------------
+        # PYTHON PLAYWRIGHT
+        # -------------------------
+
+        class_name += "Test"
+
         return (
-            class_name
-            + "Test.java"
+            PlaywrightPageGenerator.to_snake_case(
+                class_name
+            )
+            + ".py"
         )
 
     @staticmethod
@@ -87,16 +118,16 @@ class MissingScriptReviewer:
             MissingScriptReviewer.load_scenarios()
         )
 
-        java_files = (
-           ReviewFileProvider
-           .get_generated_test_files()
+        generated_files = (
+            ReviewFileProvider
+            .get_generated_test_files()
         )
 
         generated_tests = {
 
-            java_file.name
+            file.name
 
-            for java_file in java_files
+            for file in generated_files
         }
 
         finding_counter = 1

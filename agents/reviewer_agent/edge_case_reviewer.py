@@ -9,22 +9,38 @@ from agents.reviewer_agent.review_file_provider import (
     ReviewFileProvider
 )
 
+from agents.generator_agent.framework_selector import (
+    FrameworkSelector
+)
+
+from agents.generator_agent.java_test_generator import (
+    JavaTestGenerator
+)
+
+from agents.generator_agent.playwright_test_generator import (
+    PlaywrightTestGenerator
+)
+
+from agents.generator_agent.playwright_page_generator import (
+    PlaywrightPageGenerator
+)
+
 
 class EdgeCaseReviewer:
 
     @staticmethod
     def load_boundary_scenarios():
 
-        java_files = Path(
+        requirement_file = Path(
             "data/intermediate/requirement_analysis.json"
         )
 
-        if not java_files.exists():
+        if not requirement_file.exists():
 
             return []
 
         with open(
-            java_files,
+            requirement_file,
             "r",
             encoding="utf-8"
         ) as file:
@@ -43,24 +59,43 @@ class EdgeCaseReviewer:
         scenario_title: str
     ):
 
-        words = (
-            scenario_title
-            .replace("-", " ")
-            .replace("_", " ")
-            .split()
+        framework = (
+            FrameworkSelector.get_framework()
         )
 
-        class_name = ""
+        # -------------------------
+        # JAVA SELENIUM
+        # -------------------------
 
-        for word in words:
+        if framework == "java-selenium":
 
-            class_name += (
-                word.capitalize()
+            return (
+
+                JavaTestGenerator.create_class_name(
+                    scenario_title
+                )
+
+                + ".java"
             )
 
+        # -------------------------
+        # PYTHON PLAYWRIGHT
+        # -------------------------
+
+        class_name = (
+
+            PlaywrightTestGenerator.create_class_name(
+                scenario_title
+            )
+        )
+
         return (
-            class_name
-            + "Test.java"
+
+            PlaywrightPageGenerator.to_snake_case(
+                class_name
+            )
+
+            + ".py"
         )
 
     @staticmethod
@@ -72,16 +107,16 @@ class EdgeCaseReviewer:
             EdgeCaseReviewer.load_boundary_scenarios()
         )
 
-        java_files = (
+        generated_files = (
             ReviewFileProvider
             .get_generated_test_files()
         )
 
         generated_tests = {
 
-            java_file.name
+            file.name
 
-            for java_file in java_files
+            for file in generated_files
         }
 
         finding_counter = 1
@@ -139,6 +174,7 @@ class EdgeCaseReviewer:
                             "Regenerate the missing "
                             "boundary test script."
                         ),
+
                         impacted_component=
                         "Boundary Test Generation",
 

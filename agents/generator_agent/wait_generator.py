@@ -1,3 +1,8 @@
+from agents.generator_agent.framework_selector import (
+    FrameworkSelector
+)
+
+
 class WaitGenerator:
 
     @staticmethod
@@ -11,6 +16,7 @@ class WaitGenerator:
             .replace("-", "_")
             .replace("[", "_")
             .replace("]", "_")
+            .lower()
         )
 
     @staticmethod
@@ -18,6 +24,10 @@ class WaitGenerator:
         action_type: str,
         element_name: str
     ):
+
+        framework = (
+            FrameworkSelector.get_framework()
+        )
 
         element_name = (
             WaitGenerator.get_safe_element_name(
@@ -29,20 +39,34 @@ class WaitGenerator:
             action_type.upper()
         )
 
-        if action_type == "CLICK":
+        # ======================================
+        # JAVA SELENIUM
+        # ======================================
+
+        if framework == "java-selenium":
+
+            if action_type == "CLICK":
+
+                return (
+                    f"wait.until("
+                    f"ExpectedConditions."
+                    f"elementToBeClickable("
+                    f"page.get_{element_name}()"
+                    f"));"
+                )
 
             return (
                 f"wait.until("
                 f"ExpectedConditions."
-                f"elementToBeClickable("
+                f"visibilityOf("
                 f"page.get_{element_name}()"
                 f"));"
             )
 
+        # ======================================
+        # PYTHON PLAYWRIGHT
+        # ======================================
+
         return (
-            f"wait.until("
-            f"ExpectedConditions."
-            f"visibilityOf("
-            f"page.get_{element_name}()"
-            f"));"
+            'page.wait_for_load_state("networkidle")'
         )
