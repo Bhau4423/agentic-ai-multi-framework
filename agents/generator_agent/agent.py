@@ -124,6 +124,11 @@ class GeneratorAgent:
             RequirementMapper.create_mappings()
         )
 
+        print("\nRequirement Mappings")
+
+        for mapping in requirement_mappings:
+            print(mapping.page_name)
+
         # print(
         #     f"Requirement Mappings: "
         #     f"{len(requirement_mappings)}"
@@ -176,6 +181,11 @@ class GeneratorAgent:
                 requirement_mappings
             )
         )
+
+        print("\nGenerated Page Objects")
+
+        for page in page_objects:
+            print(page.page_name)
 
         generated_pages = []
 

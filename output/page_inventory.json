@@ -1,3 +1,1053 @@
 {
-    "pages": []
+    "pages": [
+        {
+            "page_name": "add_remove_elements",
+            "url": "https://the-internet.herokuapp.com/add_remove_elements/",
+            "elements": [
+                {
+                    "element_name": "Add Element",
+                    "element_type": "button",
+                    "visible_text": "Add Element",
+                    "locator": {
+                        "id": null,
+                        "name": null,
+                        "xpath": "//button[normalize-space()='Add Element']",
+                        "css_selector": "button"
+                    },
+                    "input_type": null,
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                }
+            ],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": []
+        },
+        {
+            "page_name": "checkboxes",
+            "url": "https://the-internet.herokuapp.com/checkboxes",
+            "elements": [
+                {
+                    "element_name": "checkbox_0",
+                    "element_type": "checkbox",
+                    "visible_text": "",
+                    "locator": {
+                        "id": null,
+                        "name": null,
+                        "xpath": "//input[@type='checkbox']",
+                        "css_selector": "input[type='checkbox']"
+                    },
+                    "input_type": null,
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                },
+                {
+                    "element_name": "checkbox_1",
+                    "element_type": "checkbox",
+                    "visible_text": "",
+                    "locator": {
+                        "id": null,
+                        "name": null,
+                        "xpath": "//input[@type='checkbox']",
+                        "css_selector": "input[type='checkbox']"
+                    },
+                    "input_type": null,
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                }
+            ],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [
+                {
+                    "form_name": "checkboxes",
+                    "form_id": "checkboxes",
+                    "form_action": null,
+                    "form_method": null,
+                    "elements": [
+                        {
+                            "element_name": "checkbox_0",
+                            "element_type": "checkbox",
+                            "visible_text": "",
+                            "locator": {
+                                "id": null,
+                                "name": null,
+                                "xpath": "//input[@type='checkbox']",
+                                "css_selector": "input[type='checkbox']"
+                            },
+                            "input_type": null,
+                            "label": null,
+                            "aria_label": null,
+                            "placeholder": null,
+                            "required": false,
+                            "enabled": true,
+                            "visible": true
+                        },
+                        {
+                            "element_name": "checkbox_1",
+                            "element_type": "checkbox",
+                            "visible_text": "",
+                            "locator": {
+                                "id": null,
+                                "name": null,
+                                "xpath": "//input[@type='checkbox']",
+                                "css_selector": "input[type='checkbox']"
+                            },
+                            "input_type": null,
+                            "label": null,
+                            "aria_label": null,
+                            "placeholder": null,
+                            "required": false,
+                            "enabled": true,
+                            "visible": true
+                        }
+                    ]
+                }
+            ],
+            "tables": []
+        },
+        {
+            "page_name": "download",
+            "url": "https://the-internet.herokuapp.com/download",
+            "elements": [],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "certificate (2).pdf",
+                    "href": "download/certificate (2).pdf"
+                },
+                {
+                    "text": "a.html",
+                    "href": "download/a.html"
+                },
+                {
+                    "text": "Jpeg_with_exif.jpeg",
+                    "href": "download/Jpeg_with_exif.jpeg"
+                },
+                {
+                    "text": "Screenshot from 2026-06-20 13-22-27.png",
+                    "href": "download/Screenshot from 2026-06-20 13-22-27.png"
+                },
+                {
+                    "text": "evidence-upload.txt",
+                    "href": "download/evidence-upload.txt"
+                },
+                {
+                    "text": "helina.html",
+                    "href": "download/helina.html"
+                },
+                {
+                    "text": "rf_upload_2s37zge7.txt",
+                    "href": "download/rf_upload_2s37zge7.txt"
+                },
+                {
+                    "text": "Image_download_2087.png",
+                    "href": "download/Image_download_2087.png"
+                },
+                {
+                    "text": "html.html",
+                    "href": "download/html.html"
+                },
+                {
+                    "text": "sample-1mb-test-file.dat",
+                    "href": "download/sample-1mb-test-file.dat"
+                },
+                {
+                    "text": "pdf-1mb.pdf",
+                    "href": "download/pdf-1mb.pdf"
+                },
+                {
+                    "text": "some-file.txt",
+                    "href": "download/some-file.txt"
+                },
+                {
+                    "text": "QA_ImmediateJoiner_Poonam_Nair (2).pdf",
+                    "href": "download/QA_ImmediateJoiner_Poonam_Nair (2).pdf"
+                },
+                {
+                    "text": "gatau.shtml",
+                    "href": "download/gatau.shtml"
+                },
+                {
+                    "text": "photo_cv.png",
+                    "href": "download/photo_cv.png"
+                },
+                {
+                    "text": "sample.tsx",
+                    "href": "download/sample.tsx"
+                },
+                {
+                    "text": "query.txt",
+                    "href": "download/query.txt"
+                },
+                {
+                    "text": "upload-sample.txt",
+                    "href": "download/upload-sample.txt"
+                },
+                {
+                    "text": "test-file.txt",
+                    "href": "download/test-file.txt"
+                },
+                {
+                    "text": "test.txt",
+                    "href": "download/test.txt"
+                },
+                {
+                    "text": "LambdaTest.txt",
+                    "href": "download/LambdaTest.txt"
+                },
+                {
+                    "text": "sample-upload.txt",
+                    "href": "download/sample-upload.txt"
+                },
+                {
+                    "text": "rf_upload_dzp8ox4f.txt",
+                    "href": "download/rf_upload_dzp8ox4f.txt"
+                },
+                {
+                    "text": "random_data.txt",
+                    "href": "download/random_data.txt"
+                },
+                {
+                    "text": "sample_upload.txt",
+                    "href": "download/sample_upload.txt"
+                },
+                {
+                    "text": "agent-generated-payload.txt",
+                    "href": "download/agent-generated-payload.txt"
+                },
+                {
+                    "text": "RnD_Playwright_Phase1_Phase2.docx",
+                    "href": "download/RnD_Playwright_Phase1_Phase2.docx"
+                },
+                {
+                    "text": "rf_upload_9ole_lt1.txt",
+                    "href": "download/rf_upload_9ole_lt1.txt"
+                },
+                {
+                    "text": "AutoTextFile.txt",
+                    "href": "download/AutoTextFile.txt"
+                },
+                {
+                    "text": "izaro-upload-test14177347963784967006.txt",
+                    "href": "download/izaro-upload-test14177347963784967006.txt"
+                },
+                {
+                    "text": "sample.txt",
+                    "href": "download/sample.txt"
+                },
+                {
+                    "text": "background.jpg",
+                    "href": "download/background.jpg"
+                },
+                {
+                    "text": "Resume.pdf",
+                    "href": "download/Resume.pdf"
+                },
+                {
+                    "text": "19f711ae-ff92-4d26-bece-d60ab6fae3d9.lock",
+                    "href": "download/19f711ae-ff92-4d26-bece-d60ab6fae3d9.lock"
+                },
+                {
+                    "text": "Selenium Interview Questions.txt",
+                    "href": "download/Selenium Interview Questions.txt"
+                },
+                {
+                    "text": "sample.pdf",
+                    "href": "download/sample.pdf"
+                },
+                {
+                    "text": "Updated_QA_Resume_Content.docx",
+                    "href": "download/Updated_QA_Resume_Content.docx"
+                },
+                {
+                    "text": "Resume_1.pdf",
+                    "href": "download/Resume_1.pdf"
+                },
+                {
+                    "text": "pigeon-upload-test.txt",
+                    "href": "download/pigeon-upload-test.txt"
+                },
+                {
+                    "text": "Book1.xlsx",
+                    "href": "download/Book1.xlsx"
+                },
+                {
+                    "text": "Fee Receipt.pdf",
+                    "href": "download/Fee Receipt.pdf"
+                },
+                {
+                    "text": "\ud14c\uc774\ube14\uc0dd\uc1311.xlsx",
+                    "href": "download/\ud14c\uc774\ube14\uc0dd\uc1311.xlsx"
+                },
+                {
+                    "text": "resume.pdf",
+                    "href": "download/resume.pdf"
+                },
+                {
+                    "text": "resume.txt",
+                    "href": "download/resume.txt"
+                },
+                {
+                    "text": "test_data.csv",
+                    "href": "download/test_data.csv"
+                },
+                {
+                    "text": "Capture d\u2019\u00e9cran 2026-06-11 224746.jpg",
+                    "href": "download/Capture d\u2019\u00e9cran 2026-06-11 224746.jpg"
+                },
+                {
+                    "text": "Sheetal_QE_Resume_30June2026.pdf",
+                    "href": "download/Sheetal_QE_Resume_30June2026.pdf"
+                },
+                {
+                    "text": "zero_bytes_file.txt",
+                    "href": "download/zero_bytes_file.txt"
+                },
+                {
+                    "text": "test-upload.txt",
+                    "href": "download/test-upload.txt"
+                },
+                {
+                    "text": "Aman_khan _Cover_letter.pdf",
+                    "href": "download/Aman_khan _Cover_letter.pdf"
+                },
+                {
+                    "text": "file.json",
+                    "href": "download/file.json"
+                },
+                {
+                    "text": "sample-zip-file.zip",
+                    "href": "download/sample-zip-file.zip"
+                },
+                {
+                    "text": "wordfile1.docx",
+                    "href": "download/wordfile1.docx"
+                },
+                {
+                    "text": "izaro-upload-test6000620130603559660.txt",
+                    "href": "download/izaro-upload-test6000620130603559660.txt"
+                },
+                {
+                    "text": "CoverLetter.docx",
+                    "href": "download/CoverLetter.docx"
+                },
+                {
+                    "text": "cert-upload-sample.txt",
+                    "href": "download/cert-upload-sample.txt"
+                },
+                {
+                    "text": "AmanKhan_QA.doc",
+                    "href": "download/AmanKhan_QA.doc"
+                },
+                {
+                    "text": "tmpa4fomx9i.txt",
+                    "href": "download/tmpa4fomx9i.txt"
+                },
+                {
+                    "text": "7d2c5299e08a3426d5a9d62cfd8d285a1c7cb0d7 Build report.pdf",
+                    "href": "download/7d2c5299e08a3426d5a9d62cfd8d285a1c7cb0d7 Build report.pdf"
+                },
+                {
+                    "text": "test_upload.txt",
+                    "href": "download/test_upload.txt"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": []
+        },
+        {
+            "page_name": "drag_and_drop",
+            "url": "https://the-internet.herokuapp.com/drag_and_drop",
+            "elements": [],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": []
+        },
+        {
+            "page_name": "dropdown",
+            "url": "https://the-internet.herokuapp.com/dropdown",
+            "elements": [
+                {
+                    "element_name": "dropdown",
+                    "element_type": "dropdown",
+                    "visible_text": "",
+                    "locator": {
+                        "id": "dropdown",
+                        "name": null,
+                        "xpath": "//*[@id='dropdown']",
+                        "css_selector": "#dropdown"
+                    },
+                    "input_type": null,
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                }
+            ],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": []
+        },
+        {
+            "page_name": "dynamic_content",
+            "url": "https://the-internet.herokuapp.com/dynamic_content",
+            "elements": [],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "click here",
+                    "href": "/dynamic_content?with_content=static"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": []
+        },
+        {
+            "page_name": "entry_ad",
+            "url": "https://the-internet.herokuapp.com/entry_ad",
+            "elements": [],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": []
+        },
+        {
+            "page_name": "geolocation",
+            "url": "https://the-internet.herokuapp.com/geolocation",
+            "elements": [
+                {
+                    "element_name": "Where am I?",
+                    "element_type": "button",
+                    "visible_text": "Where am I?",
+                    "locator": {
+                        "id": null,
+                        "name": null,
+                        "xpath": "//button[normalize-space()='Where am I?']",
+                        "css_selector": "button"
+                    },
+                    "input_type": null,
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                }
+            ],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": []
+        },
+        {
+            "page_name": "horizontal_slider",
+            "url": "https://the-internet.herokuapp.com/horizontal_slider",
+            "elements": [
+                {
+                    "element_name": "input_0",
+                    "element_type": "input",
+                    "visible_text": "",
+                    "locator": {
+                        "id": null,
+                        "name": null,
+                        "xpath": "//input[@type='range']",
+                        "css_selector": "input[type='range']"
+                    },
+                    "input_type": "range",
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                }
+            ],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": []
+        },
+        {
+            "page_name": "hovers",
+            "url": "https://the-internet.herokuapp.com/hovers",
+            "elements": [],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "View profile",
+                    "href": "/users/1"
+                },
+                {
+                    "text": "View profile",
+                    "href": "/users/2"
+                },
+                {
+                    "text": "View profile",
+                    "href": "/users/3"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": []
+        },
+        {
+            "page_name": "infinite_scroll",
+            "url": "https://the-internet.herokuapp.com/infinite_scroll",
+            "elements": [],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "next page",
+                    "href": "/infinite_scroll/3"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": []
+        },
+        {
+            "page_name": "inputs",
+            "url": "https://the-internet.herokuapp.com/inputs",
+            "elements": [
+                {
+                    "element_name": "input_0",
+                    "element_type": "input",
+                    "visible_text": "",
+                    "locator": {
+                        "id": null,
+                        "name": null,
+                        "xpath": "//input[@type='number']",
+                        "css_selector": "input[type='number']"
+                    },
+                    "input_type": "number",
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                }
+            ],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": []
+        },
+        {
+            "page_name": "javascript_alerts",
+            "url": "https://the-internet.herokuapp.com/javascript_alerts",
+            "elements": [
+                {
+                    "element_name": "Click for JS Alert",
+                    "element_type": "button",
+                    "visible_text": "Click for JS Alert",
+                    "locator": {
+                        "id": null,
+                        "name": null,
+                        "xpath": "//button[normalize-space()='Click for JS Alert']",
+                        "css_selector": "button"
+                    },
+                    "input_type": null,
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                },
+                {
+                    "element_name": "Click for JS Confirm",
+                    "element_type": "button",
+                    "visible_text": "Click for JS Confirm",
+                    "locator": {
+                        "id": null,
+                        "name": null,
+                        "xpath": "//button[normalize-space()='Click for JS Confirm']",
+                        "css_selector": "button"
+                    },
+                    "input_type": null,
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                },
+                {
+                    "element_name": "Click for JS Prompt",
+                    "element_type": "button",
+                    "visible_text": "Click for JS Prompt",
+                    "locator": {
+                        "id": null,
+                        "name": null,
+                        "xpath": "//button[normalize-space()='Click for JS Prompt']",
+                        "css_selector": "button"
+                    },
+                    "input_type": null,
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                }
+            ],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": []
+        },
+        {
+            "page_name": "login",
+            "url": "https://the-internet.herokuapp.com/login",
+            "elements": [
+                {
+                    "element_name": "username",
+                    "element_type": "input",
+                    "visible_text": "",
+                    "locator": {
+                        "id": "username",
+                        "name": "username",
+                        "xpath": "//*[@id='username']",
+                        "css_selector": "#username"
+                    },
+                    "input_type": "text",
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                },
+                {
+                    "element_name": "password",
+                    "element_type": "input",
+                    "visible_text": "",
+                    "locator": {
+                        "id": "password",
+                        "name": "password",
+                        "xpath": "//*[@id='password']",
+                        "css_selector": "#password"
+                    },
+                    "input_type": "password",
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                },
+                {
+                    "element_name": "Login",
+                    "element_type": "button",
+                    "visible_text": "Login",
+                    "locator": {
+                        "id": null,
+                        "name": null,
+                        "xpath": "//button[normalize-space()='Login']",
+                        "css_selector": "button"
+                    },
+                    "input_type": null,
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                }
+            ],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [
+                {
+                    "form_name": "login",
+                    "form_id": "login",
+                    "form_action": null,
+                    "form_method": null,
+                    "elements": [
+                        {
+                            "element_name": "username",
+                            "element_type": "input",
+                            "visible_text": "",
+                            "locator": {
+                                "id": "username",
+                                "name": "username",
+                                "xpath": "//*[@id='username']",
+                                "css_selector": "#username"
+                            },
+                            "input_type": "text",
+                            "label": null,
+                            "aria_label": null,
+                            "placeholder": null,
+                            "required": false,
+                            "enabled": true,
+                            "visible": true
+                        },
+                        {
+                            "element_name": "password",
+                            "element_type": "input",
+                            "visible_text": "",
+                            "locator": {
+                                "id": "password",
+                                "name": "password",
+                                "xpath": "//*[@id='password']",
+                                "css_selector": "#password"
+                            },
+                            "input_type": "password",
+                            "label": null,
+                            "aria_label": null,
+                            "placeholder": null,
+                            "required": false,
+                            "enabled": true,
+                            "visible": true
+                        },
+                        {
+                            "element_name": "Login",
+                            "element_type": "button",
+                            "visible_text": "Login",
+                            "locator": {
+                                "id": null,
+                                "name": null,
+                                "xpath": "//button[normalize-space()='Login']",
+                                "css_selector": "button"
+                            },
+                            "input_type": null,
+                            "label": null,
+                            "aria_label": null,
+                            "placeholder": null,
+                            "required": false,
+                            "enabled": true,
+                            "visible": true
+                        }
+                    ]
+                }
+            ],
+            "tables": []
+        },
+        {
+            "page_name": "notification_message_rendered",
+            "url": "https://the-internet.herokuapp.com/notification_message_rendered",
+            "elements": [],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Click here",
+                    "href": "/notification_message"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": []
+        },
+        {
+            "page_name": "tables",
+            "url": "https://the-internet.herokuapp.com/tables",
+            "elements": [],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": [
+                {
+                    "table_name": "table1",
+                    "table_id": "table1",
+                    "row_count": 5,
+                    "column_count": 6,
+                    "headers": [
+                        "Last Name",
+                        "First Name",
+                        "Email",
+                        "Due",
+                        "Web Site",
+                        "Action"
+                    ]
+                },
+                {
+                    "table_name": "table2",
+                    "table_id": "table2",
+                    "row_count": 5,
+                    "column_count": 6,
+                    "headers": [
+                        "Last Name",
+                        "First Name",
+                        "Email",
+                        "Due",
+                        "Web Site",
+                        "Action"
+                    ]
+                }
+            ]
+        },
+        {
+            "page_name": "typos",
+            "url": "https://the-internet.herokuapp.com/typos",
+            "elements": [],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [],
+            "tables": []
+        },
+        {
+            "page_name": "upload",
+            "url": "https://the-internet.herokuapp.com/upload",
+            "elements": [
+                {
+                    "element_name": "file",
+                    "element_type": "input",
+                    "visible_text": "",
+                    "locator": {
+                        "id": "file-upload",
+                        "name": "file",
+                        "xpath": "//*[@id='file-upload']",
+                        "css_selector": "#file-upload"
+                    },
+                    "input_type": "file",
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                },
+                {
+                    "element_name": "file-submit",
+                    "element_type": "input",
+                    "visible_text": "",
+                    "locator": {
+                        "id": "file-submit",
+                        "name": null,
+                        "xpath": "//*[@id='file-submit']",
+                        "css_selector": "#file-submit"
+                    },
+                    "input_type": "submit",
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": true
+                },
+                {
+                    "element_name": "input_2",
+                    "element_type": "input",
+                    "visible_text": "",
+                    "locator": {
+                        "id": null,
+                        "name": null,
+                        "xpath": "//input[@type='file']",
+                        "css_selector": "input[type='file']"
+                    },
+                    "input_type": "file",
+                    "label": null,
+                    "aria_label": null,
+                    "placeholder": null,
+                    "required": false,
+                    "enabled": true,
+                    "visible": false
+                }
+            ],
+            "links": [
+                {
+                    "text": "",
+                    "href": "https://github.com/tourdedave/the-internet"
+                },
+                {
+                    "text": "Elemental Selenium",
+                    "href": "http://elementalselenium.com/"
+                }
+            ],
+            "forms": [
+                {
+                    "form_name": "form_0",
+                    "form_id": null,
+                    "form_action": null,
+                    "form_method": null,
+                    "elements": [
+                        {
+                            "element_name": "file",
+                            "element_type": "input",
+                            "visible_text": "",
+                            "locator": {
+                                "id": "file-upload",
+                                "name": "file",
+                                "xpath": "//*[@id='file-upload']",
+                                "css_selector": "#file-upload"
+                            },
+                            "input_type": "file",
+                            "label": null,
+                            "aria_label": null,
+                            "placeholder": null,
+                            "required": false,
+                            "enabled": true,
+                            "visible": true
+                        },
+                        {
+                            "element_name": "file-submit",
+                            "element_type": "input",
+                            "visible_text": "",
+                            "locator": {
+                                "id": "file-submit",
+                                "name": null,
+                                "xpath": "//*[@id='file-submit']",
+                                "css_selector": "#file-submit"
+                            },
+                            "input_type": "submit",
+                            "label": null,
+                            "aria_label": null,
+                            "placeholder": null,
+                            "required": false,
+                            "enabled": true,
+                            "visible": true
+                        }
+                    ]
+                }
+            ],
+            "tables": []
+        }
+    ]
 }

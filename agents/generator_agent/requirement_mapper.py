@@ -189,6 +189,19 @@ class RequirementMapper:
 
                     best_matches = matched_words
 
+                if best_score == 0:
+
+                    for page in pages:
+
+                        page_name = page.get("page_name", "").lower()
+
+                        if page_name in requirement_title.lower():
+
+                            best_page = page
+                            best_score = 1
+                            best_matches = [page_name]
+                            break
+
             if best_page:
 
                 mappings.append(
